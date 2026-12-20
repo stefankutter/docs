@@ -155,6 +155,8 @@ Gut belegt ist: Vielen gelingt das ohne fremde Hilfe. In zwei Versuchen mit eine
 
 **Nach dem Alkohol-Stopp: Rechne mit Monaten, nicht mit einer Woche.** Gedrückte Stimmung, Unruhe, schlechter Schlaf, zähes Denken und Verlangen können vier bis sechs Monate dauern. Das ist ein bekanntes Bild und kein Zeichen, dass etwas schiefläuft (27 Studien; PMID 35838422). Geh regelmäßig an die Luft und beweg dich so, dass du dabei noch reden kannst. In Studien sanken damit Angst, Niedergeschlagenheit und Stress deutlich. Die Trinkmenge sank dadurch nicht verlässlich (PMID 41067768). <!-- kb: Z163, Z164 -->
 
+Wie du mit Bewegung klein anfängst, steht in Protokoll P5 „Bewegung im Alltag". Dort findest du auch vier Mini-Proben für Gleichgewicht, Kraft und Tempo als Ausgangspunkt. <!-- kb: Z164 -->
+
 **Triff große Entscheidungen in den ersten Monaten nicht allein.** Leg vorher fest, wo deine Grenzen bei Tempo, Höhe und Geld liegen. Bei frisch Entgifteten ist das Urteil über Risiko messbar verschoben (114 Personen; PMID 28815629). Die Maßnahme selbst ist nicht getestet. <!-- kb: Z168 -->
 
 # Beste Praxis, scharf {#beste-praxis}

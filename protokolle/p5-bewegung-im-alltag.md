@@ -132,6 +132,19 @@ Zeit in der Natur hebt die Stimmung. In einer großen Befragung ging es Menschen
 
 Die WHO-Spanne ist keine Obergrenze. Auch sehr viel Freizeit-Bewegung ging nicht mit höherer Sterblichkeit einher (PMID 25844730). <!-- kb: Z652 -->
 
+## Kurz ausprobieren: vier Mini-Proben {#mini-proben}
+
+Wenn du magst. Die Proben sind kein Urteil, sie geben dir einen Ausgangspunkt, den du in drei Monaten wiederholen kannst. Nur ausprobieren, wenn du dich sicher fühlst. Stell dich neben einen Tisch oder eine Stuhllehne.
+
+1. **Zehn Sekunden auf einem Bein stehen, ohne dich festzuhalten.** Unter 1 702 Menschen zwischen 51 und 75 schaffte es jeder Fünfte nicht. Diese Gruppe hatte in sieben Jahren ein 1,8-fach höheres Sterbe-Risiko (Spanne 1,2 bis 2,8; PMID 35728834). Gleichgewicht lässt sich üben, siehe Stufe 3.
+2. **Vom Boden aufstehen, möglichst ohne Hand oder Knie abzustützen.** Bei 4 282 Menschen zwischen 46 und 75 hatte die schwächste Gruppe über zwölf Jahre ein 3,8-fach höheres Sterbe-Risiko als die stärkste (Spanne 2,3 bis 7,0; PMID 40569873). In der Studie wurde genauer gewertet als bei einem Versuch zu Hause.
+3. **Eine Schnur, so lang wie deine halbe Körpergröße, um den Bauch legen.** Ein Bauchumfang über der halben Körpergröße zeigt ein frühes Risiko für Herz und Stoffwechsel besser an als Gewicht und Größe allein (PMID 26975935).
+4. **Dein Gehtempo im Vergleich zu Gleichaltrigen.** Zügige Geher hatten gegenüber langsamen ein niedrigeres Risiko, an Herz und Kreislauf zu sterben: Männer 0,62-fach, Frauen 0,80-fach, unabhängig davon, wie viel sie gingen (318 185 Menschen zwischen 40 und 69, eigene Angabe; PMID 30303933).
+
+Das sind Beobachtungen an Gruppen. Sie sagen nichts über dich als Einzelnen voraus. Sie zeigen aber, dass Gleichgewicht, Kraft in den Beinen und Tempo zählen, und alle drei lassen sich üben.
+
+<!-- kb: tor:zeiger-fragen-2026-12-20, E221 -->
+
 # Beste Praxis, scharf {#beste-praxis}
 
 **Was die Studien tragen**
