@@ -1,0 +1,30 @@
+:root{--gruen:#2b7a78;--gruen-hell:#e8f1f0;--tinte:#1f2933;--grau:#69707d;--linie:#d9dfe5;--warn:#8a3b2e;--warn-hell:#fbeeea}
+*{box-sizing:border-box}
+html{font-size:10.4pt}
+body{margin:0;color:var(--tinte);font-family:"Calibri","Carlito","Liberation Sans","Helvetica Neue",Arial,sans-serif;line-height:1.5}
+@media screen{body{max-width:760px;margin:0 auto;padding:28px 20px 60px;font-size:16px}}
+header.titel{border-bottom:2px solid var(--gruen);padding-bottom:12px;margin-bottom:14px}
+.reihe{font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;color:var(--gruen);font-weight:700}
+h1,h2,.haupt{font-family:"Cambria","Caladea","Liberation Serif",Georgia,serif;color:var(--gruen);font-weight:400}
+.haupt{font-size:2.3rem;line-height:1.15;margin:6px 0 4px}
+.unter{font-size:1.1rem;color:var(--tinte)}
+.stand{font-size:.85rem;color:var(--grau);margin-top:8px}
+h1{font-size:1.6rem;margin:1.5em 0 .4em;break-after:avoid;border-bottom:1px solid var(--linie);padding-bottom:3px}
+h2{font-size:1.2rem;margin:1.3em 0 .35em;break-after:avoid}
+p{margin:0 0 .65em}
+ul,ol{margin:0 0 .7em;padding-left:1.4em}
+li{margin-bottom:.3em}
+a{color:var(--gruen);text-decoration:none}
+.hinweis,.warn,.autor,.praxis{border-radius:6px;padding:10px 14px;margin:0 0 .9em;break-inside:avoid-page}
+.hinweis{background:#f4f6f8;border:1px solid var(--linie);font-size:.92rem}
+.warn{background:var(--warn-hell);border-left:4px solid var(--warn);break-inside:auto}
+.warn p:first-child strong{color:var(--warn)}
+.autor{background:var(--gruen-hell);border-left:4px solid var(--gruen)}
+.praxis{background:#f7f8fa;border:1px solid var(--linie);font-size:.9rem;break-inside:auto}
+.hinweis p:last-child,.warn p:last-child,.autor p:last-child,.praxis p:last-child{margin-bottom:0}
+table{border-collapse:collapse;width:100%;margin:0 0 .9em;font-size:.92rem}
+th,td{border-bottom:1px solid var(--linie);padding:5px 8px;text-align:left;vertical-align:top}
+th{color:var(--gruen);font-weight:700;border-bottom:1.5px solid var(--gruen)}
+tr{break-inside:avoid}
+#quellen-und-stand ~ ul{font-size:.82rem;color:#3d4650}
+footer.lizenz{margin-top:1.6em;padding-top:8px;border-top:1px solid var(--linie);font-size:.8rem;color:var(--grau);text-align:center}
