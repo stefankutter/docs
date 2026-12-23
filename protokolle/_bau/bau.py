@@ -8,6 +8,7 @@ Aufruf:  python3 protokolle/_bau/bau.py protokolle/p4-junk-ueberwinden.md [pool.
   Titel, Zeitschrift und Jahr kommen aus quellen.json neben diesem Skript
   (wird aus dem Quellen-Pool gefuellt, wenn er als zweites Argument kommt).
 - <!-- kb: ... --> sind unsichtbare Anker auf die Wissensbasis.
+Dazu entsteht eine .odt-Datei fuer LibreOffice (Vorlage: vorlage.odt, Kaesten: kasten.lua).
 Braucht pandoc und node mit playwright.
 """
 import json, os, re, subprocess, sys, html
@@ -61,6 +62,24 @@ def quellen(text, pool):
     return "\n".join(zeilen), fehlt
 
 
+def tabellen_rahmen(odt):
+    """Gibt allen Tabellen-Zellen der .odt-Datei duenne Linien, damit man Listen zum Abhaken drucken kann."""
+    import zipfile, shutil
+    tmp = odt + ".tmp"
+    rahmen = '<style:table-cell-properties fo:border="0.5pt solid #808080" fo:padding="0.2cm"/>'
+    with zipfile.ZipFile(odt) as ein, zipfile.ZipFile(tmp, "w") as aus:
+        for info in ein.infolist():
+            daten = ein.read(info.filename)
+            if info.filename == "content.xml":
+                x = daten.decode("utf-8")
+                x = re.sub(r'(<style:style style:name="Table(?:HeaderRowCell|RowCell)" style:family="table-cell">).*?(</style:style>)',
+                           lambda m: m.group(1) + rahmen + m.group(2), x, flags=re.S)
+                daten = x.encode("utf-8")
+            art = zipfile.ZIP_STORED if info.filename == "mimetype" else zipfile.ZIP_DEFLATED
+            aus.writestr(info, daten, compress_type=art)
+    shutil.move(tmp, odt)
+
+
 def main():
     pfad = sys.argv[1]
     pool = sys.argv[2] if len(sys.argv) > 2 else None
@@ -89,6 +108,20 @@ def main():
     pdf = os.path.join(WURZEL, kopf["datei"])
     fuss = f"Stefan Kutter · {kopf['titel']} v{kopf['version'].split()[0]}"
     subprocess.run(["node", os.path.join(HIER, "pdf.js"), hpfad, pdf, fuss], check=True)
+    # LibreOffice-Fassung zum Bearbeiten (gleicher Text, Kaesten als Absatz-Stile aus vorlage.odt)
+    odt = os.path.join(os.path.dirname(os.path.abspath(pfad)), name + ".odt")
+    titel = (kopf.get("nutzen", "") + ": " if kopf.get("nutzen") else "") + kopf["titel"]
+    subprocess.run(["pandoc", "-f", "markdown+fenced_divs-smart", "-t", "odt", "-o", odt,
+                    "--reference-doc", os.path.join(HIER, "vorlage.odt"),
+                    "--lua-filter", os.path.join(HIER, "kasten.lua"), "--toc", "--toc-depth=2",
+                    "-M", "title=" + titel,
+                    "-M", f"subtitle=Praxisprotokoll Nr. {kopf['kennung'][1:]} ({kopf['kennung']}) · {kopf['untertitel']}",
+                    "-M", "author=Stefan Kutter",
+                    "-M", f"date=Version {kopf['version']} · {kopf['datum']}",
+                    "-M", "toc-title=Inhalt", "-M", "lang=de-DE"],
+                   input=text, text=True, check=True)
+    tabellen_rahmen(odt)
+    print("ODT: ", odt)
     print("HTML:", hpfad)
     print("PDF: ", pdf)
     print("PMIDs im Text:", len(pmids(text)), "| ohne Titel im Pool:", fehlt)

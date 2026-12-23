@@ -4,6 +4,11 @@
   "journal": "Journal of consulting and clinical psychology",
   "jahr": "1996"
  },
+ "9022872": {
+  "titel": "The impact of caffeine use on tobacco cessation and withdrawal.",
+  "journal": "Addictive behaviors",
+  "jahr": "1997"
+ },
  "10796490": {
   "titel": "Lobeline for smoking cessation.",
   "journal": "The Cochrane database of systematic reviews",
@@ -24,10 +29,20 @@
   "journal": "Addictive behaviors",
   "jahr": "2003"
  },
+ "12943018": {
+  "titel": "The time course and significance of cannabis withdrawal.",
+  "journal": "Journal of abnormal psychology",
+  "jahr": "2003"
+ },
  "15021924": {
   "titel": "Kurzfristige Effekte der stationären Akutbehandlung alkoholabhängiger Patienten: Eine prospektive, multizentrische Evaluationsstudie",
   "journal": "Der Nervenarzt",
   "jahr": "2003"
+ },
+ "15289794": {
+  "titel": "Time response of cytochrome P450 1A2 activity on cessation of heavy smoking.",
+  "journal": "Clinical pharmacology and therapeutics",
+  "jahr": "2004"
  },
  "15448977": {
   "titel": "A critical review of caffeine withdrawal: empirical validation of symptoms and signs, incidence, severity, and associated features.",
@@ -37,6 +52,11 @@
  "15612860": {
   "titel": "A meta-analysis of smoking cessation interventions with individuals in substance abuse treatment or recovery.",
   "journal": "Journal of consulting and clinical psychology",
+  "jahr": "2004"
+ },
+ "15700504": {
+  "titel": "A randomized trial of concurrent versus delayed smoking intervention for patients in alcohol dependence treatment.",
+  "journal": "Journal of studies on alcohol",
   "jahr": "2004"
  },
  "16608159": {
@@ -149,6 +169,11 @@
   "journal": "Psychopharmacology",
   "jahr": "2014"
  },
+ "24828066": {
+  "titel": "Prevalence and correlates of night eating in the German general population.",
+  "journal": "PloS one",
+  "jahr": "2014"
+ },
  "25288760": {
   "titel": "Intestinal permeability, gut-bacterial dysbiosis, and behavioral markers of alcohol-dependence severity",
   "journal": "Proceedings of the National Academy of Sciences",
@@ -164,10 +189,25 @@
   "journal": "JAMA internal medicine",
   "jahr": "2015"
  },
+ "25872596": {
+  "titel": "Simultaneous versus concurrent use of alcohol and cannabis in the National Alcohol Survey.",
+  "journal": "Alcoholism, clinical and experimental research",
+  "jahr": "2015"
+ },
+ "25893849": {
+  "titel": "Cannabis withdrawal and sleep: A systematic review of human studies.",
+  "journal": "Substance abuse",
+  "jahr": "2016"
+ },
  "26473759": {
   "titel": "Updating ACSM's Recommendations for Exercise Preparticipation Health Screening.",
   "journal": "Medicine and science in sports and exercise",
   "jahr": "2015"
+ },
+ "26607941": {
+  "titel": "Reduced dietary intake of simple sugars alters perceived sweet taste intensity but not perceived pleasantness.",
+  "journal": "The American journal of clinical nutrition",
+  "jahr": "2016"
  },
  "26690637": {
   "titel": "Voluntary temporary abstinence from alcohol during \"Dry January\" and subsequent alcohol use.",
@@ -180,8 +220,18 @@
   "jahr": "2015"
  },
  "26975935": {
-  "titel": "Waist-to-height ratio as an indicator of ‘early health risk’: simpler and more predictive than using a ‘matrix’ based on BMI and waist circumference",
-  "journal": "BMJ Open",
+  "titel": "Waist-to-height ratio as an indicator of 'early health risk': simpler and more predictive than using a 'matrix' based on BMI and waist circumference.",
+  "journal": "BMJ open",
+  "jahr": "2016"
+ },
+ "27865015": {
+  "titel": "Cannabis use during treatment for alcohol use disorders predicts alcohol treatment outcomes.",
+  "journal": "Addiction (Abingdon, England)",
+  "jahr": "2017"
+ },
+ "27878808": {
+  "titel": "Interventions for tobacco use cessation in people in treatment for or recovery from substance use disorders.",
+  "journal": "The Cochrane database of systematic reviews",
   "jahr": "2016"
  },
  "27998379": {
@@ -219,9 +269,19 @@
   "journal": "Journal of experimental psychology. General",
   "jahr": "2018"
  },
+ "29312056": {
+  "titel": "Comparative Analysis of Potential Risk Factors for at-Risk Gambling, Problem Gambling and Gambling Disorder among Current Gamblers-Results of the Austrian Representative Survey 2015.",
+  "journal": "Frontiers in psychology",
+  "jahr": "2017"
+ },
  "29730627": {
   "titel": "Short-term abstinence from alcohol and changes in cardiovascular risk factors, liver function tests and cancer-related growth factors: a prospective observational study",
   "journal": "BMJ Open",
+  "jahr": "2018"
+ },
+ "29747132": {
+  "titel": "Do 'environmental bads' such as alcohol, fast food, tobacco, and gambling outlets cluster and co-locate in more deprived areas in Glasgow City, Scotland?",
+  "journal": "Health & place",
   "jahr": "2018"
  },
  "30264137": {
@@ -230,13 +290,18 @@
   "jahr": "2019"
  },
  "30303933": {
-  "titel": "Walking Pace Is Associated with Lower Risk of All-Cause and Cause-Specific Mortality",
-  "journal": "Medicine & Science in Sports & Exercise",
-  "jahr": "2018"
+  "titel": "Walking Pace Is Associated with Lower Risk of All-Cause and Cause-Specific Mortality.",
+  "journal": "Medicine and science in sports and exercise",
+  "jahr": "2019"
  },
  "30563873": {
   "titel": "How does exercise treatment compare with antihypertensive medications? A network meta-analysis of 391 randomised controlled trials assessing exercise and medication effects on systolic blood pressure.",
   "journal": "British journal of sports medicine",
+  "jahr": "2019"
+ },
+ "30570304": {
+  "titel": "Meta-analysis of the efficacy of psychological and medical treatments for binge-eating disorder.",
+  "journal": "Journal of consulting and clinical psychology",
   "jahr": "2019"
  },
  "30580203": {
@@ -294,6 +359,16 @@
   "journal": "Psychology and Health",
   "jahr": "2020"
  },
+ "32271390": {
+  "titel": "Prevalence of Cannabis Withdrawal Symptoms Among People With Regular or Dependent Use of Cannabinoids: A Systematic Review and Meta-analysis.",
+  "journal": "JAMA network open",
+  "jahr": "2020"
+ },
+ "32648806": {
+  "titel": "Does cannabis complement or substitute alcohol consumption? A systematic review of human and animal studies.",
+  "journal": "Journal of psychopharmacology (Oxford, England)",
+  "jahr": "2020"
+ },
  "32811622": {
   "titel": "Benzodiazepine misuse in adults with alcohol use disorder: Prevalence, motives and patterns of use",
   "journal": "Journal of Substance Abuse Treatment",
@@ -303,6 +378,11 @@
   "titel": "Sudden Caffeine Withdrawal Triggers Migraine-A Randomized Controlled Trial.",
   "journal": "Frontiers in neurology",
   "jahr": "2020"
+ },
+ "33028074": {
+  "titel": "Global prevalence of gaming disorder: A systematic review and meta-analysis.",
+  "journal": "The Australian and New Zealand journal of psychiatry",
+  "jahr": "2021"
  },
  "33439858": {
   "titel": "Human walking in the real world: Interactions between terrain type, gait parameters, and energy expenditure.",
@@ -319,6 +399,11 @@
   "journal": "The Cochrane database of systematic reviews",
   "jahr": "2021"
  },
+ "33865376": {
+  "titel": "Oral magnesium supplementation for insomnia in older adults: a Systematic Review & Meta-Analysis.",
+  "journal": "BMC complementary medicine and therapies",
+  "jahr": "2021"
+ },
  "34096763": {
   "titel": "Interventions for improving psychological detachment from work: A meta-analysis.",
   "journal": "Journal of occupational health psychology",
@@ -333,6 +418,11 @@
   "titel": "A systematic review of addiction substitution in recovery: Clinical lore or empirically-based?",
   "journal": "Clinical psychology review",
   "jahr": "2021"
+ },
+ "34606033": {
+  "titel": "Socio-Demographic Factors, Gambling Behaviour, and the Level of Gambling Expenditure: A Population-Based Study.",
+  "journal": "Journal of gambling studies",
+  "jahr": "2022"
  },
  "34611902": {
   "titel": "Interventions for preventing weight gain after smoking cessation.",
@@ -352,6 +442,11 @@
  "35247352": {
   "titel": "Daily steps and all-cause mortality: a meta-analysis of 15 international cohorts.",
   "journal": "The Lancet. Public health",
+  "jahr": "2022"
+ },
+ "35301358": {
+  "titel": "Binge eating disorder.",
+  "journal": "Nature reviews. Disease primers",
   "jahr": "2022"
  },
  "35420700": {
@@ -439,10 +534,20 @@
   "journal": "Brain sciences",
   "jahr": "2024"
  },
+ "39280291": {
+  "titel": "Impacts of digital social media detox for mental health: A systematic review and meta-analysis.",
+  "journal": "Narra J",
+  "jahr": "2024"
+ },
  "39462416": {
   "titel": "Comparison of two different stretching strategies to improve hip extension mobility in healthy and active adults: a crossover clinical trial.",
   "journal": "BMC musculoskeletal disorders",
   "jahr": "2024"
+ },
+ "40143939": {
+  "titel": "Concentration of gambling spending by product type: analysis of gambling accounts records in Norway.",
+  "journal": "Addiction research & theory",
+  "jahr": "2025"
  },
  "40217183": {
   "titel": "The best approaches and doses of exercise for improving sleep quality: a network meta-analysis and dose-response relationship study.",
@@ -450,13 +555,18 @@
   "jahr": "2025"
  },
  "40569873": {
-  "titel": "Sitting–rising test scores predict natural and cardiovascular causes of deaths in middle-aged and older men and women",
-  "journal": "European Journal of Preventive Cardiology",
-  "jahr": "2025"
+  "titel": "Sitting-rising test scores predict natural and cardiovascular causes of deaths in middle-aged and older men and women.",
+  "journal": "European journal of preventive cardiology",
+  "jahr": "2026"
  },
  "40713949": {
   "titel": "Daily steps and health outcomes in adults: a systematic review and dose-response meta-analysis.",
   "journal": "The Lancet. Public health",
+  "jahr": "2025"
+ },
+ "40918053": {
+  "titel": "Magnesium Bisglycinate Supplementation in Healthy Adults Reporting Poor Sleep: A Randomized, Placebo-Controlled Trial.",
+  "journal": "Nature and science of sleep",
   "jahr": "2025"
  },
  "41067768": {
@@ -487,6 +597,11 @@
  "42218273": {
   "titel": "Reversible alterations of brain acetate metabolism associated with alcohol consumption",
   "journal": "Neuropsychopharmacology",
+  "jahr": "2026"
+ },
+ "42661485": {
+  "titel": "Magnesium Supplementation for Sleep in Adults: A Systematic Review of Randomized Controlled Trials.",
+  "journal": "Journal of dietary supplements",
   "jahr": "2026"
  },
  "42745461": {

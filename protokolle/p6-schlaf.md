@@ -1,12 +1,15 @@
 ---
 kennung: P6
+nutzen: "Ruhiger durch die Nacht"
 titel: "Schlaf"
-untertitel: "Basis-Protokoll: schneller einschlafen, ruhiger durchschlafen, ohne Mittel anfangen"
-version: "0.9 (Entwurf zur Durchsicht)"
+untertitel: "Einschlafen · Rhythmus · Abend"
+version: "0.95 (Entwurf zur Durchsicht)"
 datum: "Dezember 2026"
-kb_version: "v56j"
+kb_version: "v57o"
 datei: "sk_schlaf_protokoll.pdf"
 ---
+
+**Für wen ist dieses Protokoll?** Für alle, die abends lange wach liegen oder nachts oft wach werden und ohne Mittel anfangen wollen. Wer die Prinzipien dahinter vertiefen will, findet die geistig-emotionale Seite in Protokoll P2, dem „Geistig-Emotionalen Regenerationsprotokoll".
 
 ::: hinweis
 **Wichtiger Hinweis:** Dieses Dokument ist eine Informationsgrundlage für das Gespräch mit deiner Praxis. Es ersetzt keinen ärztlichen Rat. Lies zuerst den Abschnitt „Erst klären". Ein verordnetes Mittel wird nie auf eigene Faust abgesetzt oder umgestellt.
@@ -40,6 +43,14 @@ Zähl für dich, wie viel passt. Es gibt keine Schwelle und kein Urteil.
 - **Du nimmst ein Schlaf- oder Beruhigungsmittel:** Setz es nicht plötzlich ab. Das Absetzen wird mit der Praxis geplant und kann Monate dauern. <!-- kb: Z562, Z180 -->
 :::
 
+**Vor dem Start in der Praxis ansprechen:**
+
+- **Lautes Schnarchen mit Atem-Pausen,** die jemand bei dir bemerkt hat. <!-- kb: Z1174 -->
+- **Unruhige Beine am Abend oder Zuckungen der Beine im Schlaf.** Dahinter kann eine eigene Schlaf-Störung stecken. <!-- kb: Z1175 -->
+- **Ungewolltes Einschlafen am Tag,** etwa beim Lesen, Fernsehen oder am Steuer. Müdigkeit allein ist bei Schlafproblemen häufig, echtes Einnicken spricht eher für eine andere Ursache. <!-- kb: Z1176 -->
+- **Auffälliges Verhalten im Schlaf:** Du sprichst, schlägst, stehst auf oder scheinst Träume auszuleben. <!-- kb: Z1177 -->
+- **Schicht- oder Nachtarbeit, Schlafmittel seit Wochen und gedrückte Stimmung** gehören in das Gespräch mit der Praxis, weil sie den Weg verändern. Schlafmittel nie auf eigene Faust absetzen. <!-- kb: Z1178, Z180 -->
+
 **Beim nächsten Termin ansprechen:**
 
 - **Drei Zeichen, dass ein Schlaf- oder Beruhigungsmittel zum Problem wird:** Es geht vor der Zeit aus, du bittest öfter um mehr, und die Wirkung lässt nach, obwohl es anfangs gut half. <!-- kb: Z534 -->
@@ -50,11 +61,15 @@ Zähl für dich, wie viel passt. Es gibt keine Schwelle und kein Urteil.
 - **Morgenlicht:** Bei einer Augenerkrankung, bei Mitteln, die lichtempfindlich machen, oder bei einer bipolaren Erkrankung vorher in der Praxis fragen. <!-- kb: I016 -->
 - **Mund zukleben in der Nacht** gehört nicht in dieses Protokoll. In einer Übersicht von 2025 zeigten nur zwei von zehn Untersuchungen eine Besserung, und bei verstopfter Nase oder Aufstoßen kann es gefährlich werden. <!-- kb: I018 -->
 
-# Worum es geht {#worum-es-geht}
+# 1. Das Problem: Müde, aber wach {#worum-es-geht}
+
+::: hinweis
+**Kernmechanismus**
 
 **Schlaf lässt sich nicht erzwingen, aber vorbereiten.** Zwei Dinge müssen am Abend zusammenkommen: genug Schlafdruck und eine innere Uhr, die auf Nacht steht. Ist der Schlafdruck am Abend zu schwach oder wird er gestört, liegst du lange wach, obwohl du müde bist. <!-- kb: Z400 -->
 
 **Die innere Uhr wird am Morgen gestellt.** Helles Licht am Morgen setzt den Zeitpunkt, ab dem der Körper am Abend das Schlafhormon Melatonin ausschüttet. Licht am Abend schiebt diesen Zeitpunkt nach hinten. <!-- kb: I016, I017 -->
+:::
 
 **Koffein wirkt länger, als man denkt.** In 24 Studien kostete Koffein im Mittel 45 Minuten Schlaf, verlängerte das Einschlafen um 9 Minuten und kürzte den Tiefschlaf (PMID 36870101). Eine zweite Auswertung über 22 Versuche kommt auf 35 Minuten (PMID 41124973). <!-- kb: Z864 -->
 
@@ -62,7 +77,9 @@ Zähl für dich, wie viel passt. Es gibt keine Schwelle und kein Urteil.
 
 **Der Kopf lässt eher los, was einen Platz hat.** In einem Schlaflabor schliefen Menschen schneller ein, wenn sie vorher fünf Minuten lang aufschrieben, was am nächsten Tag zu tun ist. Wer aufschrieb, was schon erledigt war, lag länger wach (57 junge Erwachsene; PMID 29058942). <!-- kb: E237 -->
 
-# Die Stufen {#stufen}
+# 2. Das Protokoll: Rahmen und Stufen {#stufen}
+
+**Der Rahmen:** Der Morgen-Anker ist die feste Aufstehzeit mit Morgenlicht (Stufe 2). Die Tages-Regel ist der letzte Kaffee am frühen Nachmittag. Der Abend-Anker ist, den Tag abzuschließen (Stufe 3).
 
 Von leicht nach anspruchsvoll. Bleib auf einer Stufe, bis sie von selbst läuft. Du entscheidest, wo du anfängst.
 
@@ -123,10 +140,10 @@ Das Programm passt, wenn geklärt ist, ob dein Thema das Einschlafen oder das Du
 Sie sind ein Zusatz zu den Stufen, kein Ersatz.
 
 - **Melisse als Tee:** 1,5 bis 4,5 Gramm zerkleinerte Blätter auf eine Tasse, ein- bis dreimal täglich. Das sind ein bis drei Teelöffel. So nennt es die europäische Monographie, als traditionelles Mittel bei leichten Stressbeschwerden samt Schlaf. <!-- kb: I134 -->
-- **Magnesium am Abend:** Wähle Glycinat oder Citrat. Das billige Oxid bleibt größtenteils im Darm. Gib dem Versuch drei bis vier Wochen. Wird der Stuhl weich, war es zu viel. Zu Schilddrüsenhormon und Osteoporose-Mitteln einige Stunden Abstand halten. Magnesium dämpft die Erregbarkeit von Nerven und Muskeln. Eine Studie, die damit besseren Schlaf misst, liegt in der Wissensbasis nicht vor. <!-- kb: I034 -->
+- **Magnesium am Abend:** Ob Magnesium beim Schlaf hilft, ist nicht eindeutig. Bei Älteren mit Einschlaf-Problemen ging das Einschlafen in kleinen Versuchen etwas schneller, insgesamt sind die Ergebnisse uneinheitlich (PMID 33865376, 42661485). Eher ein Hinweis ist es für Ältere mit Einschlaf-Problemen und für Menschen, die wenig Magnesium essen, also wenig Nüsse, Vollkorn und Hülsenfrüchte (PMID 40918053). Wenn du es versuchst: Wähle Glycinat oder Citrat. Das billige Oxid bleibt größtenteils im Darm. Gib dem Versuch drei bis vier Wochen. Wird der Stuhl weich, war es zu viel. Zu Schilddrüsenhormon und Osteoporose-Mitteln einige Stunden Abstand halten. <!-- kb: Z1179, Z1180, I034 -->
 - **Baldrian mit Hopfen:** Die feste Kombination hat kleine eigene Belege gegen Schein-Mittel, aus Studien mit Hersteller-Präparaten. Baldrian allein war in 18 Versuchen nicht besser als ein Schein-Mittel (PMID 20347389, 17486686). Lies die Zusammensetzung: Manche Kombi-Präparate enthalten zusätzlich Johanniskraut, das Blutverdünner, die Pille und viele andere Mittel abschwächt. <!-- kb: Z447, Z448, I085 -->
 
-# Beste Praxis, scharf {#beste-praxis}
+# 3. Wo die Belege stehen {#beste-praxis}
 
 **Was die Studien tragen**
 
@@ -140,18 +157,25 @@ Sie sind ein Zusatz zu den Stufen, kein Ersatz.
 
 <!-- kb: Z441, Z442, Z403, Z864, Z445, E237 -->
 
-**Was nicht trägt, auch wenn man es oft hört**
+**Nicht eindeutig**
 
-- **„Schlaf-Tipps reichen."** Allein waren sie schlechter als ein Programm (PMID 30264137). <!-- kb: Z444 -->
-- **„Baldrian hilft beim Einschlafen."** Allein nicht: 0,7 Minuten Unterschied zum Schein-Mittel (PMID 20347389). <!-- kb: Z447 -->
-- **„Melatonin ist die natürliche Schlaftablette."** Umstritten. In 19 Versuchen schliefen die Teilnehmer 7 Minuten schneller ein und 8 Minuten länger (PMID 23691095). Die US-Schlafmedizin rät bei anhaltender Schlafstörung davon ab, ebenso von frei verkäuflichen Antihistaminika, Tryptophan und Baldrian. Alle diese Empfehlungen sind schwach (PMID 27998379). <!-- kb: Z446, Z449 -->
-- **„Blaulicht-Brille, und ich schlafe durch."** Der Rhythmus verschiebt sich, der Schlaf selbst wird kaum messbar besser. Eine Zusammenschau von 17 Studien nennt die Belege niedrig. <!-- kb: I017 -->
-- **„Ein Glas hilft beim Schlafen."** Beim Einschlafen vielleicht, beim Schlafen nicht: Schon zwei Gläser kürzen den Traumschlaf. <!-- kb: E240 -->
-- **„Ich brauche acht Stunden."** Auch das beste Verfahren verlängert die Schlaf-Dauer kaum. Was sich ändert, ist, wie schwer die Schlafstörung wiegt (PMID 28392168). <!-- kb: Z441 -->
+- **Melatonin:** In 19 Versuchen schliefen die Teilnehmer 7 Minuten schneller ein und 8 Minuten länger (PMID 23691095). Die US-Schlafmedizin rät bei anhaltender Schlafstörung davon ab, ebenso von frei verkäuflichen Antihistaminika, Tryptophan und Baldrian. Alle diese Empfehlungen sind schwach (PMID 27998379). <!-- kb: Z446, Z449 -->
+- **Magnesium:** kleine Versuche mit gemischten Ergebnissen, die Wirkung ist eher klein (PMID 33865376, 42661485). <!-- kb: Z1179, Z1180 -->
+
+**Bisher ohne Nachweis für dieses Ziel**
+
+- **Baldrian allein fürs Einschlafen:** 0,7 Minuten Unterschied zum Schein-Mittel (PMID 20347389). Die feste Kombination mit Hopfen hat kleine eigene Belege. <!-- kb: Z447, Z448 -->
+- **Blaulicht-Brille fürs Durchschlafen:** Der Rhythmus verschiebt sich, der Schlaf selbst wird kaum messbar besser. Eine Zusammenschau von 17 Studien nennt die Belege niedrig. <!-- kb: I017 -->
+- **Schlaf-Tipps allein:** Sie schnitten schwächer ab als ein Programm (PMID 30264137). Als Teil des Programms gehören sie dazu. <!-- kb: Z444 -->
+
+**Was Studien genauer zeigen, als man oft hört**
+
+- **Ein Glas zum Schlafen:** Beim Einschlafen hilft es vielleicht, den Schlaf danach stört es. Schon zwei Gläser kürzen den Traumschlaf. <!-- kb: E240 -->
+- **Acht Stunden:** Auch das beste Verfahren verlängert die Schlaf-Dauer kaum. Was sich ändert, ist, wie schwer die Schlafstörung wiegt (PMID 28392168). <!-- kb: Z441 -->
 
 **Der Bettpartner ist ein eigener Faktor.** In einer kleinen Laborstudie hatten Paare beim gemeinsamen Schlafen rund 10 Prozent mehr Traumschlaf als allein. Es geht nicht nur um Schnarchen, sondern auch um Temperatur, Bewegung, Rhythmus und das Gefühl von Sicherheit. <!-- kb: E201 -->
 
-# Notiz des Autors {#notiz-des-autors}
+# Praxiserfahrung: Notiz des Autors {#notiz-des-autors}
 
 ::: autor
 *Dieser Abschnitt gehört Stefan. Er schreibt ihn selbst. Als Rohstoff stehen hier nur Dinge, die er im Projekt schon gesagt oder gewählt hat:*
@@ -207,9 +231,46 @@ Diese Fragen kannst du mitnehmen. Sie sind für alle Leser gleich.
 **Koffein und Bewegung.** Koffein: minus 45 Minuten Gesamt-Schlafzeit, Latenz plus 9 Minuten, weniger Tiefschlaf (24 Studien; PMID 36870101). Bewegung: PSQI minus 2,19 Punkte nach mindestens zwei Monaten, Latenz und Dauer ohne Unterschied (PMID 34163383). <!-- kb: Z864, Z445 -->
 :::
 
+```{=opendocument}
+<text:p text:style-name="Seitenumbruch"/>
+```
+
+# Mein Schlaf-Tagebuch: 14 Nächte zum Ausdrucken {#mein-plan}
+
+Jeden Morgen ausfüllen. Meine feste Aufstehzeit: ..................   Letzter Kaffee bis: ..................
+
+| Nacht | Datum | Licht aus um | Einschlafen dauerte etwa | Wie oft wach, wann am längsten | Erholt (1 bis 10) | Notiz (Kaffee, Alkohol, Harndrang, Schmerz) |
+|---|---|---|---|---|---|---|
+| 1 | | | | | | |
+| 2 | | | | | | |
+| 3 | | | | | | |
+| 4 | | | | | | |
+| 5 | | | | | | |
+| 6 | | | | | | |
+| 7 | | | | | | |
+| 8 | | | | | | |
+| 9 | | | | | | |
+| 10 | | | | | | |
+| 11 | | | | | | |
+| 12 | | | | | | |
+| 13 | | | | | | |
+| 14 | | | | | | |
+
+Nach 14 Nächten: Mein Thema ist eher  ☐ Einschlafen   ☐ Durchschlafen
+
+```{=opendocument}
+<text:p text:style-name="Seitenumbruch"/>
+```
+
+# Zusammenfassung und Ausblick {#ausblick}
+
+Schlaf lässt sich nicht erzwingen, aber vorbereiten. Vierzehn Nächte Tagebuch zeigen, ob es ums Einschlafen oder ums Durchschlafen geht. Dann kommen die feste Aufstehzeit mit Morgenlicht, der letzte Kaffee am frühen Nachmittag und ein Abend, der den Tag abschließt. Reicht das nicht, ist das Schlaf-Programm das Verfahren mit den besten Belegen.
+
+Bewegung am Tag steht in Protokoll P5. Wer abends etwas zum Abschalten braucht, findet den Weg dazu in Protokoll P4.
+
 # Quellen und Stand {#quellen-und-stand}
 
-Stand: Dezember 2026, Fassung 0.9. Die Aussagen stammen aus der geprüften Wissensbasis des Projekts (Version v56j). Jede Zahl nennt, an wem und wie gemessen wurde. „Nie untersucht" heißt nicht „wirkt nicht".
+Stand: Dezember 2026, Fassung 0.95. Die Aussagen stammen aus der geprüften Wissensbasis des Projekts (Version v57o). Jede Zahl nennt, an wem und wie gemessen wurde. „Noch nicht untersucht“ ist kein Ergebnis in die eine oder andere Richtung.
 
 **Leitlinien**
 

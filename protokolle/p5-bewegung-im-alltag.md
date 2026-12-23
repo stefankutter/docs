@@ -1,12 +1,15 @@
 ---
 kennung: P5
+nutzen: "Wieder in Gang kommen"
 titel: "Bewegung im Alltag"
-untertitel: "Basis-Protokoll: von nichts zu etwas, und dann Schritt für Schritt mehr"
-version: "0.9 (Entwurf zur Durchsicht)"
+untertitel: "Gehen · Kraft · Gleichgewicht"
+version: "0.95 (Entwurf zur Durchsicht)"
 datum: "Dezember 2026"
-kb_version: "v56j"
+kb_version: "v57o"
 datei: "sk_bewegung_im_alltag_protokoll.pdf"
 ---
+
+**Für wen ist dieses Protokoll?** Für alle, die sich wenig bewegen und klein anfangen wollen, in jedem Alter. Es ist die Basis für viele andere Protokolle. Wer die Prinzipien dahinter vertiefen will, findet die geistig-emotionale Seite in Protokoll P2, dem „Geistig-Emotionalen Regenerationsprotokoll".
 
 ::: hinweis
 **Wichtiger Hinweis:** Dieses Dokument ist eine Informationsgrundlage für das Gespräch mit deiner Praxis. Es ersetzt keinen ärztlichen Rat. Lies zuerst den Abschnitt „Erst klären". Ein verordnetes Mittel wird nie auf eigene Faust abgesetzt oder umgestellt.
@@ -20,6 +23,7 @@ Zähl für dich, wie viel passt. Es gibt keine Schwelle und kein Urteil.
 
 - Du sitzt den größten Teil des Tages. <!-- kb: Z643 -->
 - Nach dem Essen wirst du müde und träge. <!-- kb: I021 -->
+:::
 - Du weißt, dass Bewegung dir guttäte, und es passiert trotzdem nicht. <!-- kb: I189 -->
 - Du hast schon öfter hart angefangen und nach zwei Wochen aufgehört. <!-- kb: Z693, Z656 -->
 - Auf der Treppe kommst du schneller außer Atem als früher. <!-- kb: Z685 -->
@@ -61,7 +65,10 @@ Die meisten können mit zügigem Gehen einfach anfangen. Wer bisher wenig aktiv 
 
 Ein ausführlicher, freier Selbst-Check vor mehr Bewegung ist der PAR-Q+: <https://eparmedx.com>. <!-- kb: Z681 -->
 
-# Worum es geht {#worum-es-geht}
+# 1. Das Problem: Wenn der Körper das Sitzen gelernt hat {#worum-es-geht}
+
+::: hinweis
+**Kernmechanismus**
 
 **Der größte Gewinn liegt im Schritt von nichts zu etwas.** In einer Auswertung von 661 137 Erwachsenen über 14 Jahre hatten schon die, die sich etwas bewegten, aber unter der empfohlenen Mindestmenge blieben, ein um ein Fünftel niedrigeres Sterbe-Risiko als die, die sich gar nicht bewegten. Ab etwa der drei- bis fünffachen Mindestmenge kam kaum noch etwas dazu (PMID 25844730). Mit Bewegungsmesser zeigt sich: Jede Stärke zählt, auch die leichte, und viel Sitzen erhöht das Risiko (PMID 31434697). <!-- kb: Z643 -->
 
@@ -71,7 +78,9 @@ Ein ausführlicher, freier Selbst-Check vor mehr Bewegung ist der PAR-Q+: <https
 
 **Der Antrieb kommt oft erst beim Tun.** Fang mit der kleinsten Handlung an, bevor du dich danach fühlst, und plane sie mit Uhrzeit, nicht nach Stimmung. <!-- kb: I189 -->
 
-# Die Stufen {#stufen}
+# 2. Das Protokoll: Rahmen und Stufen {#stufen}
+
+**Der Rahmen:** Bewegung bekommt feste Plätze im Tag, nicht einen Platz nach Stimmung. Der Morgen-Anker sind die sieben Minuten Aufrichten (Stufe 4). Der Anker nach dem Essen sind zehn Minuten Gehen (Stufe 1). Alles andere baut darauf auf.
 
 Von leicht nach anspruchsvoll. Bleib auf einer Stufe, bis sie von selbst läuft. Du entscheidest, wo du anfängst.
 
@@ -118,6 +127,19 @@ Zeit in der Natur hebt die Stimmung. In einer großen Befragung ging es Menschen
 - **Fang früh an,** am besten schon vor dem Schlusstag. Dann bleibt die Bewegung eher (kleine Studie; PMID 12726782). <!-- kb: Z635 -->
 - **Leg deine Grenzen vorher fest:** Tempo, Höhe, Risiko. Und plane die Belohnung nach dem Sport ohne Alkohol. <!-- kb: Z168, Z641 -->
 
+## In der Schwangerschaft {#schwanger}
+
+Ist die Schwangerschaft ohne Komplikation, ist Bewegung sicher, auch wenn du neu anfängst. Sie erhöht das Risiko für Fehlgeburt, niedriges Geburtsgewicht oder frühe Geburt nicht. Besprich es trotzdem früh in der Vorsorge (ACOG, Exercise During Pregnancy, Stand 2024). <!-- kb: Z954 -->
+
+- **Wie viel:** Gut sind mindestens 150 Minuten mäßige Bewegung pro Woche, etwa fünfmal 30 Minuten zügiges Gehen. Mäßig heißt: Du kannst noch reden, aber nicht mehr singen. <!-- kb: Z955 -->
+- **Einstieg:** Wer neu anfängt, beginnt mit 5 Minuten am Tag und legt jede Woche 5 Minuten zu, bis es 30 Minuten sind. Wer vorher schon viel trainiert hat, kann weitermachen, wenn das eigene Team einverstanden ist. <!-- kb: Z956 -->
+- **Was es bringt:** Bewegung in der Schwangerschaft lindert Rückenschmerzen und Verstopfung und kann das Risiko für Schwangerschafts-Diabetes, Präeklampsie und Kaiserschnitt senken. <!-- kb: Z957 -->
+- **Besser meiden:** Kontakt- und Ballsportarten mit Stößen gegen den Bauch, Sport mit Sturz-Gefahr (Ski, Surfen, Reiten, Gelände-Rad), heißes Yoga, Tauchen und Sport über 1800 Metern Höhe, wenn du nicht dort lebst. Lange flach auf dem Rücken liegen oder still stehen ebenfalls meiden, und nicht überhitzen. Gut geeignet sind zügiges Gehen, Schwimmen, Standrad und Kurse für Schwangere. <!-- kb: Z959 -->
+
+::: warn
+**Hör sofort auf und ruf deine Frauenärztin oder Hebamme an bei:** Blutung aus der Scheide, Schwindel oder Ohnmachtsgefühl, Atemnot schon vor dem Start, Brustschmerz, Kopfschmerz, Muskelschwäche, Schmerz oder Schwellung in der Wade, regelmäßigen schmerzhaften Wehen, oder wenn Flüssigkeit aus der Scheide läuft. <!-- kb: Z958 -->
+:::
+
 ## Wie viel ist genug? {#mengen}
 
 | Ziel | Menge | Gemessen an |
@@ -145,7 +167,7 @@ Das sind Beobachtungen an Gruppen. Sie sagen nichts über dich als Einzelnen vor
 
 <!-- kb: tor:zeiger-fragen-2026-12-20, E221 -->
 
-# Beste Praxis, scharf {#beste-praxis}
+# 3. Wo die Belege stehen {#beste-praxis}
 
 **Was die Studien tragen**
 
@@ -154,17 +176,17 @@ Das sind Beobachtungen an Gruppen. Sie sagen nichts über dich als Einzelnen vor
 - **Bei Typ-2-Diabetes** senkt Bewegung den Langzeit-Zucker, am stärksten bei hohem Ausgangswert (126 Studien; PMID 38241499). <!-- kb: Z646 -->
 - **Kraft plus Gleichgewicht** senkt Stürze und Sport-Verletzungen (PMID 31792067, 24100287). <!-- kb: I179, Z663 -->
 
-**Was nicht trägt, auch wenn man es oft hört**
+**Was Studien genauer zeigen, als man oft hört**
 
-- **„Es müssen 10 000 Schritte sein."** Nein. Der Nutzen ist schon bei 7 000 deutlich (PMID 40713949). <!-- kb: Z642 -->
-- **„Dehnen schützt vor Verletzungen."** Nein. In 25 Versuchen mit 26 610 Teilnehmern schützte Dehnen nicht, Kraft und Gleichgewicht schon (PMID 24100287). Eine Dehn-Folge ersetzt kein Kraft-Training. <!-- kb: Z663 -->
-- **„Gehen schützt vor Stürzen."** Gehen allein nicht. Bei hohem Sturz-Risiko rät die Leitlinie von zügigem Gehen ohne Anleitung ab und empfiehlt Gleichgewicht und Kraft dazu (AWMF S3 183-002, Empfehlung 40; Grundlage ist ein einzelner Versuch). <!-- kb: Z705 -->
-- **„Draußen wirkt besser als drinnen."** Umstritten. Zwei große Auswertungen kommen zu gegenteiligen Ergebnissen. Gegen gar keine Bewegung hilft beides klar (PMID 42058299). <!-- kb: Z654 -->
-- **„Mehr Kraft-Training ist immer besser."** Über etwa zwei Stunden pro Woche ist ein Zusatz-Nutzen für die Lebenserwartung nicht mehr gezeigt. Ein Schaden auch nicht (PMID 35228201). <!-- kb: Z651 -->
+- **10 000 Schritte:** Es müssen nicht so viele sein. Der Nutzen ist schon bei 7 000 deutlich (PMID 40713949). <!-- kb: Z642 -->
+- **Dehnen als Schutz vor Verletzungen:** bisher ohne Nachweis für dieses Ziel. In 25 Versuchen mit 26 610 Teilnehmern schützten Kraft und Gleichgewicht, Dehnen allein nicht (PMID 24100287). Dehnen kann aus anderen Gründen guttun. Es ersetzt nur das Kraft-Training nicht. <!-- kb: Z663 -->
+- **Gehen als Schutz vor Stürzen:** Gehen ist gut belegt für vieles, für dieses Ziel reicht es allein nicht. Bei hohem Sturz-Risiko empfiehlt die Leitlinie Gleichgewicht und Kraft dazu und rät von zügigem Gehen ohne Anleitung ab (AWMF S3 183-002, Empfehlung 40; Grundlage ist ein einzelner Versuch). <!-- kb: Z705 -->
+- **Draußen oder drinnen:** nicht eindeutig. Zwei große Auswertungen kommen zu gegenteiligen Ergebnissen. Gut belegt ist: Beides hilft klar gegenüber gar keiner Bewegung (PMID 42058299). <!-- kb: Z654 -->
+- **Mehr Kraft-Training:** Über etwa zwei Stunden pro Woche ist ein Zusatz-Nutzen für die Lebenserwartung bisher nicht gezeigt, ein Schaden auch nicht (PMID 35228201). <!-- kb: Z651 -->
 
 **Ein Hinweis für Menschen, die seit Jahrzehnten sehr viel Ausdauer-Sport treiben:** Sie haben häufiger Ablagerungen in den Herzkranzgefäßen. Ob das zu mehr Herzinfarkten führt, ist nicht bekannt (Männer zwischen 45 und 70; PMID 36881712). Bei Herzstolpern ist das eine Frage für die Praxis. <!-- kb: Z649, Z650 -->
 
-# Notiz des Autors {#notiz-des-autors}
+# Praxiserfahrung: Notiz des Autors {#notiz-des-autors}
 
 ::: autor
 *Dieser Abschnitt gehört Stefan. Er schreibt ihn selbst. Als Rohstoff stehen hier nur Dinge, die er im Projekt schon gesagt oder gewünscht hat:*
@@ -207,9 +229,46 @@ Diese Fragen kannst du mitnehmen. Sie sind für alle Leser gleich. Ein Extra-Ter
 **Blutdruck.** Netzwerk-Auswertung über 391 Versuche ohne direkten Vergleich: insgesamt senken Medikamente den systolischen Wert um 3,96 mmHg stärker als Bewegung; bei Hypertonie kein erkennbarer Unterschied zu vier Wirkstoff-Klassen, bei höherem Verzerrungs-Risiko der Bewegungs-Versuche (PMID 30563873). <!-- kb: Z645 -->
 :::
 
+```{=opendocument}
+<text:p text:style-name="Seitenumbruch"/>
+```
+
+# Mein Wochenplan: zum Ausdrucken {#mein-plan}
+
+Woche vom ..................... bis .....................   Mein fester Platz im Tag: .........................
+
+| Tag | Aufrichten am Morgen | 10 Minuten nach dem Essen | Schritte oder Minuten zügig | Kraft und Gleichgewicht | Notiz |
+|---|---|---|---|---|---|
+| Mo | | | | | |
+| Di | | | | | |
+| Mi | | | | | |
+| Do | | | | | |
+| Fr | | | | | |
+| Sa | | | | | |
+| So | | | | | |
+
+**Meine Mini-Proben (freiwillig)**
+
+| Probe | Heute, Datum: ............ | In drei Monaten, Datum: ............ |
+|---|---|---|
+| Zehn Sekunden auf einem Bein | | |
+| Vom Boden aufstehen | | |
+| Schnur um den Bauch (halbe Körpergröße) | | |
+| Gehtempo im Vergleich zu Gleichaltrigen | | |
+
+```{=opendocument}
+<text:p text:style-name="Seitenumbruch"/>
+```
+
+# Zusammenfassung und Ausblick {#ausblick}
+
+Der größte Gewinn liegt im Schritt von nichts zu etwas. Zehn Minuten Gehen nach dem Essen sind der Anfang, dann kommen mehr zügige Schritte, zweimal pro Woche Kraft mit Gleichgewicht und das Aufrichten am Morgen. Feste Plätze im Tag tragen besser als gute Vorsätze.
+
+Wer gerade etwas ablegt, findet den Weg dazu in Protokoll P4. Der Schlaf steht in Protokoll P6.
+
 # Quellen und Stand {#quellen-und-stand}
 
-Stand: Dezember 2026, Fassung 0.9. Die Aussagen stammen aus der geprüften Wissensbasis des Projekts (Version v56j). Jede Zahl nennt, an wem und wie gemessen wurde. „Nie untersucht" heißt nicht „wirkt nicht". Der Teil zur Bewegung in der Schwangerschaft folgt mit der nächsten Fassung.
+Stand: Dezember 2026, Fassung 0.95. Die Aussagen stammen aus der geprüften Wissensbasis des Projekts (Version v57o). Jede Zahl nennt, an wem und wie gemessen wurde. „Noch nicht untersucht“ ist kein Ergebnis in die eine oder andere Richtung. Der Teil zur Bewegung in der Schwangerschaft folgt mit der nächsten Fassung.
 
 **Leitlinien**
 
