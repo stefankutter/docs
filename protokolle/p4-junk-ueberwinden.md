@@ -3,11 +3,33 @@ kennung: P4
 nutzen: "Raus aus der Schleife"
 titel: "Junk überwinden"
 untertitel: "Belohnungs-System · Ausschleichen · Dabeibleiben"
-version: "0.95 (Entwurf zur Durchsicht)"
+version: "1.0 (zur Freigabe)"
 datum: "Dezember 2026"
 kb_version: "v57o"
 datei: "sk_junk_ueberwinden_protokoll.pdf"
 ---
+
+::: autor
+**Vorwort: eine persönliche Notiz**
+
+Die Grenzen zwischen Gewöhnung, Abhängigkeit und Sucht sind in der Praxis fließend. Es gibt den Begriff des Suchtgedächtnisses. Es ist an Rückfällen beteiligt, und es redet uns auch ein, unser Konsum sei gar nicht so problematisch.
+
+Dazu kommt der Vergleich. Wir kennen aus dem Umfeld oder aus den Medien immer jemanden, den es scheinbar stärker erwischt hat. Dann heißt es „halb so wild bei mir", „einen Tod muss man ja sterben" oder das berüchtigte „ich könnte jederzeit aufhören, es schmeckt mir halt".
+
+Ein bekannter Rauchstopp-Autor hat es gut auf den Punkt gebracht: Niemand erinnert sich an den Moment, in dem er beschlossen hat, Raucher zu werden. Es ist in den meisten Fällen eine Falle, eine Entführung unseres Belohnungssystems. Selbst der oft genannte Nervenschutz durch Nikotin ist schwächer belegt als angenommen: Bei frühem Parkinson bremste ein Nikotin-Pflaster den Verlauf im Versuch nicht (PMID 38320207). <!-- kb: Z589 -->
+
+Dieses Protokoll soll keine Moralpredigt sein. Dazu wäre ich auch nicht in der Position. Es soll zeigen, was die Forschung und einige Praxiserfahrungen zum erfolgreichen Ausstieg sagen, und zwar möglichst ohne Nervenschäden oder Notfälle zu riskieren.
+
+In der Traumatherapie gilt als klar, was der Volksmund schon lange kennt: Die Substanz ist Sanitäter in der Not, aber auf Dauer eben doch der Untergang.
+
+Wonach wir im Grunde suchen, ist in P2 zur geistig-emotionalen Balance zusammengetragen: Erfüllung und Bindung, Stimulation und Bestätigung. Der Spruch „Sucht sucht" trägt für mich nach wie vor. Im Spirituellen ist es die Rückverbindung mit dem Schöpfer.
+
+Wie in diesem Protokoll mehrfach gewarnt: Nach jahrelanger Gewöhnung würde ich mich nicht auf Spontanheilung verlassen. Ein harter Entzug belastet das Gehirn über Wochen. Das lässt sich medizinisch abfedern, und auch das Ausschleichen der häufigsten Alltags-Substanzen lässt sich angenehmer gestalten.
+
+*Stefan Kutter*
+:::
+
+<!-- kb: autor -->
 
 **Für wen ist dieses Protokoll?** Für alle, denen etwas schwer zu lassen fällt, obwohl es ihnen nicht guttut: Kaffee, Essen, Alkohol, Cannabis, Zigaretten, Bildschirm oder Glücksspiel. Es zeigt zuerst den gemeinsamen Weg und dann je ein kurzes Kapitel. Wer die Prinzipien dahinter vertiefen will, findet die geistig-emotionale Seite in Protokoll P2, dem „Geistig-Emotionalen Regenerationsprotokoll".
 
@@ -48,7 +70,7 @@ Ein Alleingang scheidet aus, wenn eines davon zutrifft: <!-- kb: E209, Z811, Z80
 - Trinken über den Tag verteilt, also schon vor dem Abend
 - täglich hohe Mengen
 - früher schon ein Krampfanfall oder ein Delir beim Aufhören
-- Filmrisse schon bei kleinen Mengen
+- Filmrisse schon bei relativ kleinen Mengen
 - eine Leber- oder Herzerkrankung
 - gleichzeitig Beruhigungsmittel oder starke Schmerzmittel
 
@@ -63,8 +85,6 @@ Ein Alleingang scheidet aus, wenn eines davon zutrifft: <!-- kb: E209, Z811, Z80
 - Wer Migräne hat, lässt Koffein nicht von heute auf morgen weg, sondern langsam. In einem kleinen Versuch löste das plötzliche Weglassen bei 7 von 9 Migräne-Kranken einen Anfall aus (PMID 33013662). <!-- kb: Z862, Z475 -->
 - Manche Schmerz- und Kopfschmerz-Tabletten enthalten Koffein. Wer sie regelmäßig nimmt, bespricht das Ausschleichen mit der Praxis. <!-- kb: Z861 -->
 
-**Rauchen:** Wenn du gerade mit dem Trinken aufhörst, braucht der Rauchstopp einen eigenen Plan. In den Versuchen begann er nach dem Entzug und mit einigen Wochen Vorbereitung, nicht mittendrin (PMID 19549054). <!-- kb: Z198 -->
-
 ::: warn
 **Rauchstopp und Dauer-Medikamente:** Wenn du Dauer-Medikamente nimmst und mit dem Rauchen aufhörst, sag das deiner Praxis. Bei manchen Mitteln steigt der Spiegel im Blut, und die Menge muss angepasst werden. <!-- kb: Z1181, Z180 -->
 :::
@@ -78,7 +98,7 @@ Ein Alleingang scheidet aus, wenn eines davon zutrifft: <!-- kb: E209, Z811, Z80
 
 **Jedes Mittel hat eine Aufgabe übernommen.** Kaffee macht wach. Das Glas am Abend lässt Druck ab. Die Zigarette gliedert den Tag. Forscher unterscheiden drei Gründe, zu einem Mittel zu greifen: um etwas Gutes noch schöner zu machen, um Druck abzulassen, und weil es einfach dazugehört. Die meisten Menschen haben mehr als einen Grund. Es ist ein Profil, keine Schublade (PMID 31557278). <!-- kb: E228, E229, E230 -->
 
-**Der Körper stellt sich darauf ein.** Dann hebt das Mittel vor allem das Loch auf, das es selbst gegraben hat. Wer täglich Kaffee trinkt, ist mit Koffein nur etwa so wach wie Menschen, die keinen trinken. In einem Versuch mit 369 Personen hob der Kaffee bei den Gewohnheits-Trinkern vor allem den Entzug über Nacht auf (PMID 23108937). Beim Glas am Abend lernt der Körper, dass Entlastung aus dem Glas kommt, und die Unruhe kehrt am nächsten Tag eher stärker zurück. <!-- kb: Z868, E229 -->
+**Der Körper stellt sich darauf ein.** Dann hebt das Mittel vor allem das Loch auf, das es selbst gegraben hat. Wer täglich Kaffee trinkt, ist mit Koffein nur etwa so wach wie Menschen, die keinen trinken. In einem Versuch mit 369 Personen hob der Kaffee bei den Gewohnheits-Trinkern vor allem den Entzug über Nacht auf (PMID 23108937). Beim Alkohol am Abend lernt der Körper, dass Entlastung aus dem Glas kommt, und die Unruhe kehrt am nächsten Tag eher stärker zurück. <!-- kb: Z868, E229 -->
 :::
 
 ## 1.2 Warum es von selbst läuft und was sich umkehrt {#umkehr}
@@ -87,13 +107,13 @@ Ein Alleingang scheidet aus, wenn eines davon zutrifft: <!-- kb: E209, Z811, Z80
 
 **Nur wegnehmen reicht selten.** Was am besten wirkt, belohnt ein anderes Verhalten verlässlich oder bedient dieselbe Aufgabe auf einem anderen Weg. Beim Rauchen ist das am besten belegt: Nikotin-Ersatz in zwei Formen gehört zu den wirksamsten Hilfen. Ein beliebiger angenehmer Ersatz reicht nicht. Er muss dieselbe Aufgabe treffen. <!-- kb: I150, Z565 -->
 
-**Das meiste kehrt sich um.** Nach dem Koffein-Entzug kommt die eigene Wachheit zurück. Nach etwa drei Wochen ohne Alkohol ist die Darmwand wieder dicht, nach etwa einem Monat verbrennt das Gehirn wieder wie bei Menschen, die nicht trinken (gemessen an Menschen, die sehr viel getrunken hatten; PMID 25288760, 42218273). Nach dem Rauchstopp geht es der Stimmung besser, nicht schlechter (102 Studien, Beobachtung; PMID 33687070). <!-- kb: Z868, Z141, Z142, Z585 -->
+**Das meiste kehrt sich um.** Nach dem Koffein-Entzug kommt die eigene Wachheit zurück. Nach etwa drei Wochen ohne Alkohol ist die Darmwand wieder dicht, nach etwa einem Monat verbrennt das Gehirn wieder normal Glukose wie bei Menschen, die nicht trinken (gemessen an Menschen, die sehr viel getrunken hatten; PMID 25288760, 42218273). Nach dem Rauchstopp geht es der Stimmung besser, nicht schlechter (102 Studien, Beobachtung; PMID 33687070). <!-- kb: Z868, Z141, Z142, Z585 -->
 
 ## 1.3 Wenn eines geht und etwas anderes wächst {#verlagerung}
 
 Achte beim Weglassen darauf, ob etwas anderes mehr wird: Cannabis statt Alkohol, Süßes statt Zigarette, Bildschirm statt Feierabend-Bier. <!-- kb: Z1188 -->
 
-Die Regel ist das nicht. In den meisten von 96 Studien wurde mit dem Aufhören auch anderes besser. Wo doch etwas anderes an die Stelle trat, waren die Ergebnisse schlechter (PMID 34536796). Darum lohnt der Blick darauf. <!-- kb: Z167, Z1032 -->
+Die Regel ist das nicht. In den meisten von 96 Studien wurden mit dem Aufhören auch andere Lebensbereiche besser. Wo jedoch andere Substanzen oder Laster an die Stelle traten, waren die Ergebnisse schlechter (PMID 34536796). Darum lohnt der Blick darauf. <!-- kb: Z167, Z1032 -->
 
 # 2. Das Protokoll: Der Rahmen {#stufen}
 
@@ -102,9 +122,9 @@ Du entscheidest, wo du anfängst. Der Rahmen gilt für jedes Kapitel.
 ## 2.1 Die Reihenfolge {#reihenfolge}
 
 1. **Zuerst die Sicherheit.** Wer täglich viel trinkt oder Beruhigungsmittel nimmt, hört damit nie von heute auf morgen allein auf, sondern klärt den Weg vorher mit der Praxis. <!-- kb: Z1183, Z180 -->
-2. **Pro Zeit ein großer Schritt.** Was du gerade aufgibst, braucht ein paar Wochen Aufmerksamkeit. Kleine Anpassungen an anderer Stelle sind dabei in Ordnung. Das ist aus den Entzugs-Verläufen abgeleitet. Einen Versuch, der „eins nach dem anderen" mit „alles zugleich" vergleicht, gibt es für Alltags-Junk nicht. <!-- kb: Z1184 -->
-3. **Kaffee steht vorn.** Er ist der leichteste Einstieg, und besserer Schlaf macht alles Weitere leichter: Wer vor dem Rauchstopp schlecht schläft, fällt häufiger zurück (PMID 28553407). <!-- kb: Z614 -->
-4. **Alkohol und Rauchen zugleich?** Mit dem Rauchen aufhören, während man das Trinken angeht, gefährdet das Trockenbleiben nach den meisten Studien nicht (PMID 27878808, 15612860). Ein großer Versuch fand es schlechter (PMID 15700504). Das ist also nicht eindeutig. Wer gerade frisch mit dem Trinken aufhört, kann das Rauchen auch einige Wochen später angehen. <!-- kb: Z1186 -->
+2. **Kaffee ist oft der einfachste Einstieg,** und besserer Schlaf macht alles Weitere leichter: Wer zum Beispiel vor dem Rauchstopp schlecht schläft, fällt häufiger zurück (PMID 28553407). <!-- kb: Z614 -->
+3. **Eins nach dem anderen, außer wo Dinge zusammenhängen.** Es kann leichter sein, sich auf das Weglassen eines Lasters zu konzentrieren. Die Ausnahme: Wer mit dem Rauchen aufhört, verringert zugleich den Kaffee. Rauchen beschleunigt den Abbau von Koffein. Nach dem Stopp wirkt die gewohnte Menge darum deutlich stärker. Das kann den Kreislauf belasten und sich wie Entzug anfühlen. Mehr dazu in Kapitel 3.1. <!-- kb: Z1184, Z1182 -->
+4. **Alkohol und Rauchen zugleich?** Die meisten Studien sprechen dafür, dass der Rauchstopp dem Trockenbleiben nicht schadet (PMID 27878808). In einer Auswertung von 19 Versuchen blieben die, die während der Behandlung auch mit dem Rauchen aufhörten, sogar etwa 25 % häufiger dauerhaft abstinent (PMID 15612860). Ein großer Versuch fand das gleichzeitige Aufhören schlechter (PMID 15700504). Die Sorge „nicht beides auf einmal" ist also eher nicht bestätigt, ganz eindeutig ist die Lage nicht. Nikotin-Ersatz ist auch während der Alkohol-Behandlung möglich (PMID 19549054). Wer gerade frisch mit dem Trinken aufhört, kann das Rauchen auch einige Wochen später angehen. <!-- kb: Z1186, Z198 -->
 
 ## 2.2 Eine Woche hinschauen {#stufe-1}
 
@@ -116,17 +136,27 @@ Leg dann einen Wenn-dann-Satz fest für den Moment, in dem du sonst zugreifst: �
 
 ## 2.3 Morgen-Anker {#morgen-anker}
 
-Leg für den ersten Griff des Tages einen festen Ersatz bereit: Licht, kurze Bewegung, etwas mit Eiweiß. Koffein ersetzt Schlaf nie, es verschiebt ihn nur. <!-- kb: I041 -->
+Leg für den ersten Griff des Tages einen festen Ersatz bereit: Licht, kurze Bewegung, eine Mahlzeit mit Eiweiß. <!-- kb: I041 -->
 
 ## 2.4 Abend-Anker {#abend-anker}
 
-Der Abend ohne Glas, ohne Zigarette oder ohne Bildschirm ist zuerst eine Lücke. Entscheide vorher, was dort hinkommt: ein Getränk, das du magst, ein Spaziergang, ein fester Anruf. <!-- kb: Z175 -->
+Der Abend ohne Glas, ohne Zigarette oder ohne Bildschirm ist zuerst eine Lücke. Entscheide vorher, was dort hinkommt: ein alkoholfreies Getränk, das du magst, ein Spaziergang, ein fester Anruf. <!-- kb: Z175 -->
 
 ::: autor
 **Praxiserfahrung**
 
-*Platz für Stefan: eine eigene Erfahrung zum Rahmen.*
+Das Festlegen und Einschleifen neuer Routinen ist für mich das Wichtigste bei Entgiftung und Entschlackung:
+
+- das klassische Dehnen an der frischen Luft mit Blick in den Himmel, um die natürliche Produktion der Botenstoffe anzuregen
+- konsequentes Morgengebet, Gebet vor dem Essen und vor dem Schlafen
+- Bibelstudium, am besten regelmäßig, aber auch bei Bedarf: bei unruhigem Geist oder in Versuchung
+
+Die wichtigste Disziplin habe ich selbst noch nicht gemeistert: konsequent bleiben, wenn der erste Leidensdruck überwunden ist. Der Blutzucker ist wieder im normalen Bereich, die Allergie überwunden, im Alltag ist wieder mehr Energie da, und schon kommt der Leichtsinn zurück, gerade auf Reisen.
+
+Ich war erstaunt zu lesen, dass ein Vorsatz wie der „Saubere Januar" ein halbes Jahr später tatsächlich mit geringerem Konsum einhergeht. Das Einschleifen neuer Routinen ist also zentral. Echte Entwöhnung ist anfangs keine reine Frage der Disziplin. Die Disziplin kommt spätestens dann, wenn es darum geht, nicht „mit dem Hinterteil wieder einzureißen", was zuvor mühsam erarbeitet wurde.
 :::
+
+<!-- kb: autor, Z171 -->
 
 # 3. Die Kapitel {#kapitel}
 
@@ -140,7 +170,7 @@ Der Abend ohne Glas, ohne Zigarette oder ohne Bildschirm ist zuerst eine Lücke.
 
 **Zum Rechnen:** Für gesunde Erwachsene gelten bis 400 mg Koffein am Tag als unbedenklich und bis 200 mg auf einmal, in Schwangerschaft und Stillzeit bis 200 mg am Tag (EFSA 2015). Richtwerte: Espresso 80 mg, eine Tasse Filterkaffee 90 mg, eine große Tasse Schwarztee 50 mg, eine Dose Cola 40 mg, ein Energy-Drink 80 mg. Die Werte schwanken stark. <!-- kb: Z849, Z850, Z852 -->
 
-**Statt der Tasse am Nachmittag:** Licht, kurze Bewegung, etwas mit Eiweiß. Koffein ersetzt Schlaf nie, es verschiebt ihn nur. <!-- kb: I041 -->
+**Statt der Tasse am Nachmittag:** Licht, kurze Bewegung, eine Mahlzeit mit Eiweiß. Koffein ersetzt Schlaf nie, es verschiebt ihn nur. <!-- kb: I041 -->
 
 Gut belegt ist: Vielen gelingt das ohne fremde Hilfe. In zwei Versuchen mit einem schriftlichen Plan sanken Koffein und Beschwerden, auch 20 Wochen später noch (PMID 30580203, 41864111). Ob schrittweise besser ist als plötzlich, hat kein Versuch verglichen.
 
@@ -154,38 +184,48 @@ Essen kann dieselbe Aufgabe übernehmen wie das Glas am Abend: Druck ablassen, b
 
 **Was gut belegt ist:** Bei wiederkehrenden Essanfällen hilft eine Gesprächs-Behandlung mit Verhaltens-Übungen am deutlichsten. Der Fachname ist kognitive Verhaltenstherapie. Auch ein strukturiertes Selbsthilfe-Programm nach diesem Muster hilft vielen (81 Versuche, 7 515 Personen; PMID 30570304). <!-- kb: Z1028 -->
 
-**Zucker:** Wer über Monate deutlich weniger Zucker isst, empfindet Süßes stärker. Dass Süßes dadurch weniger lockt, ist bisher ohne Nachweis: In einem kleinen Versuch mit 33 Personen blieb die Vorliebe nach drei Monaten gleich (PMID 26607941). <!-- kb: Z1031 -->
-
 **Wann zur Praxis:** Wenn Essanfälle wiederkehren, sprich es an. Gesprächs-Behandlung ist der erste Weg. <!-- kb: Z1029 -->
 
-*[Lücke für Stefan: Ein erster Schritt für den Alltag bei Zucker und Essanfällen steht noch nicht geprüft in der Wissensbasis.]*
+::: autor
+**Praxiserfahrung**
+
+Ich gehe davon aus, dass problematisches Essen deutlich häufiger vorkommt, als die niedrigen Zahlen der Studien zu Essanfällen nahelegen. Das zeigen schon das Durchschnittsgewicht und der allgemeine Hang zur Völlerei.
+
+Ein praktisches Problem: Dem Essen können wir nicht aus dem Weg gehen wie anderen Substanzen.
+
+Mir persönlich hat am besten geholfen, keine verzehrfertigen Snacks griffbereit zu haben, weder zu Hause noch im Reisegepäck, besonders in Phasen mit viel Arbeit am Schreibtisch. Stattdessen bereite ich Mahlzeiten aus „Trockenzeug" frisch zu und halte sonst eher Rohzutaten wie Gemüse bereit.
+
+Hilfreich finde ich auch, in Gesellschaft zu essen und danach gemeinsam den Abwasch zu erledigen oder das Restaurant zu verlassen. Und durchaus das Umfeld um Unterstützung zu bitten. Nur weil jemand kein offensichtliches Übergewicht hat, heißt das nicht, dass die Essmenge passt: Fettleber, Verdauungsprobleme und Diabetes sind weit verbreitet.
+:::
+
+<!-- kb: autor -->
 
 ## 3.3 Alkohol {#alkohol}
 
-**Für wen:** Für alle, die regelmäßig, aber nicht täglich viel trinken und einen Monat Pause ausprobieren wollen. Wenn du jeden Tag trinkst und im Tagesverlauf Zittern, Schwitzen oder Unruhe kennst, die mit dem ersten Glas weggeht: Hör nicht auf eigene Faust auf, sondern frag deine Praxis, wie du es sicher angehst. <!-- kb: Z170 -->
+**Für wen:** Für alle, die regelmäßig, aber nicht täglich viel trinken und einen Monat Pause ausprobieren wollen. Trifft eines der Zeichen aus „Erst klären" auf dich zu, führt der Weg zuerst über die Praxis. <!-- kb: Z170 -->
 
-**Was es bringt:** Nach einem Monat Pause war bei Menschen, die etwas zu viel tranken, die Blutzucker-Regelung um etwa ein Viertel besser. Blutdruck und Gewicht waren leicht gesunken, ohne dass sie anders aßen oder sich mehr bewegten (94 mit Pause gegen 47 ohne, Beobachtung; PMID 29730627). Wer mitmacht, trinkt ein halbes Jahr später meist weniger als vorher, auch wenn der Monat nicht ganz geklappt hat (857 Teilnehmende; PMID 26690637). <!-- kb: Z171 -->
+**Was es bringt:** Nach einem Monat Pause war bei Menschen, die etwas zu viel tranken, die Blutzucker-Regelung um etwa ein Viertel besser. Blutdruck und Gewicht waren leicht gesunken, ohne dass sie anders aßen oder sich mehr bewegten (PMID 29730627). Wer mitmacht, trinkt ein halbes Jahr später meist weniger als vorher, auch wenn der Monat nicht ganz geklappt hat (857 Teilnehmende; PMID 26690637). <!-- kb: Z171 -->
 
 **Die Schritte:**
 
 1. **Lass die Rausch-Abende weg.** Am besten sagt den Erfolg voraus, wie selten man im Monat davor betrunken war. Weniger Abende mit hohem Konsum sind schon die halbe Vorbereitung. <!-- kb: Z172 -->
 2. **Übe deinen Nein-Satz.** Wer sich zutraut, in Gesellschaft abzulehnen, hält eher durch. Leg dir einen Satz zurecht, der zu dir passt, und sag ihn einmal laut, bevor du ihn brauchst. Zum Beispiel: „Ich bereite mich auf den sauberen Januar vor." <!-- kb: Z173 -->
 3. **Hol dir Begleitung.** Wer sich anmeldete und die Erinnerungs-Mails nutzte, hielt öfter durch (4 232 Teilnehmende; PMID 32216557). Eine Verabredung mit einem Menschen tut es auch. <!-- kb: Z174 -->
-4. **Vergib die Abend-Zeit vorher.** Der Abend ohne Glas ist zuerst eine Lücke. Entscheide jetzt, was dort hinkommt: ein Getränk, das du magst, ein Spaziergang, ein fester Anruf. <!-- kb: Z175 -->
+4. **Vergib die Abend-Zeit vorher,** siehe Abend-Anker: ein alkoholfreies Getränk, das du magst, ein Spaziergang, ein fester Anruf. <!-- kb: Z175 -->
 5. **Fülle wieder auf, was Alkohol dem Körper entzieht.** Die Klassiker sind ein hochwertiges Vitamin-B-Präparat und Magnesium als Glycinat oder Citrat. Ein gutes Omega-3-Präparat und Zink als Picolinat oder Bisglycinat, oder Zink-Carnosin, können hilfreich sein. Nimm alles nach Angabe auf der Packung und iss regelmäßig. Wenn dich ein B-Präparat mit aktiven Formen aufgedreht macht, nimm eines ohne. Das ersetzt nichts, was dir eine Praxis verordnet hat. <!-- kb: Z176 -->
 6. **Rechne mit ein paar unruhigen Nächten.** Der Schlaf wird in der ersten Woche oft erst schlechter und dann besser. Das ist kein Zeichen, dass es nicht wirkt. <!-- kb: Z177 -->
 
 *Woran du es merkst:* Nach etwa zwei bis drei Wochen klarere Morgen und ein ruhigerer Bauch. Nach einem Monat oft etwas weniger Gewicht und ein ruhigerer Blutdruck. <!-- kb: Z178 -->
 
-**Wenn ein ganzer Monat nicht passt: weniger trinken.** Auch das ist ein anerkanntes Ziel und kein Trostpreis. Die Bausteine: feste alkoholfreie Tage, alkoholfreie und alkoholische Getränke im Wechsel, eine Obergrenze pro Stunde, und alles aufgeschrieben. Als risikoarm gilt für gesunde Erwachsene: höchstens etwa zwei kleine Bier am Tag bei Männern und eines bei Frauen, dazu mindestens zwei Tage pro Woche ohne Alkohol. Risikofrei gibt es nicht. Die Grenze gilt nicht ab 65 Jahren, nicht in der Schwangerschaft und nicht bei körperlicher Krankheit (AWMF S3 076-001). <!-- kb: I039, Z126 -->
+**Wenn ein ganzer Monat nicht passt: weniger trinken.** Auch das ist ein anerkanntes Ziel und kein Trostpreis. Die Bausteine: feste alkoholfreie Tage, alkoholfreie und alkoholische Getränke im Wechsel, eine Obergrenze pro Stunde, und alles aufgeschrieben. Als risikoarm gilt für gesunde Erwachsene: höchstens etwa zwei kleine Bier am Tag bei Männern und eines bei Frauen, dazu mindestens zwei Tage pro Woche ohne Alkohol. Risikofreie Alkoholmengen gibt es jedoch nicht. Die Grenze gilt nicht ab 65 Jahren, nicht in der Schwangerschaft und nicht bei körperlicher Krankheit (AWMF S3 076-001). <!-- kb: I039, Z126 -->
 
-**Wenn du nach einer Pause wieder trinkst,** zählt das erste Glas mehr als die Menge. In Versuchen steigerte schon ein Glas vorab das Verlangen und die Trinkmenge danach. Gefährlicher als das Glas ist danach der Gedanke „jetzt ist es eh egal". <!-- kb: E145 -->
+**Wenn du nach einer Pause wieder trinkst,** zählt das erste Glas mehr als die Menge. In Versuchen steigerte schon ein Glas vorab das Verlangen und die Trinkmenge danach. Was dann zählt, steht in Kapitel 4. <!-- kb: E145 -->
 
 ## 3.4 Cannabis {#cannabis}
 
 Manche wechseln zwischen Cannabis und Alkohol hin und her. Ob Cannabis den Alkohol ersetzt oder dazu verführt, ist nicht eindeutig: Von 65 Studien finden 30 einen Ersatz, 17 ein Mehr von beidem und 14 keines von beiden (PMID 32648806). Wer gerade mit dem Trinken aufhört, hatte mit Cannabis im Mittel etwas weniger alkoholfreie Tage (1 383 Personen; PMID 27865015). <!-- kb: Z1032 -->
 
-**Beides zur selben Zeit:** Wer Alkohol und Cannabis zusammen nimmt, trinkt meist mehr und hat etwa doppelt so oft Folgen wie Fahren unter Einfluss, Streit oder Verletzungen wie mit Alkohol allein (8 626 Erwachsene; PMID 25872596). <!-- kb: Z1033 -->
+**Beides zur selben Zeit:** Wer Alkohol und Cannabis zusammen nimmt, trinkt meist mehr und hat etwa doppelt so oft Folgen wie Fahren unter Einfluss, Streit oder Verletzungen als mit Alkohol allein (8 626 Erwachsene; PMID 25872596). <!-- kb: Z1033 -->
 
 **Was dich beim Aufhören erwartet:** Wer regelmäßig Cannabis nimmt und aufhört, bekommt oft Entzugs-Zeichen: Gereiztheit, Unruhe, schlechter Schlaf, wenig Appetit. Das ist häufig und geht vorbei (47 Studien; PMID 32271390). Die Zeichen beginnen meist nach 1 bis 3 Tagen, sind nach 2 bis 6 Tagen am stärksten und klingen meist nach 4 bis 14 Tagen ab. Der Schlaf kann länger gestört sein (PMID 12943018, 25893849). <!-- kb: Z1034, Z1035 -->
 
@@ -209,10 +249,6 @@ Manche wechseln zwischen Cannabis und Alkohol hin und her. Ob Cannabis den Alkoh
 - Der Geschmack kommt zurück, vorn an der Zunge nach etwa zwei Wochen (PMID 28261024). <!-- kb: Z602 -->
 - Im ersten Jahr kommen im Mittel gut vier Kilo dazu, das meiste in den ersten drei Monaten. Etwa jeder Sechste nimmt ab (PMID 22782848). Das ist kein Grund weiterzurauchen. <!-- kb: Z586, I040 -->
 
-**Kaffee in dieser Zeit halbieren,** siehe Kapitel 3.1. <!-- kb: Z1185 -->
-
-**Dauer-Medikamente:** Sag deiner Praxis, dass du aufhörst. Bei manchen Mitteln steigt danach der Spiegel im Blut. <!-- kb: Z1181 -->
-
 ## 3.6 Bildschirm und Spielen {#bildschirm}
 
 **Pause von sozialen Medien:** Ob sie hilft, ist nicht eindeutig. Auf die Stimmung wirkte sie in Versuchen leicht günstig, auf Stress und Zufriedenheit bisher nicht (10 Studien; PMID 39280291). <!-- kb: Z1036 -->
@@ -221,15 +257,19 @@ Manche wechseln zwischen Cannabis und Alkohol hin und her. Ob Cannabis den Alkoh
 
 **Bildschirm am Abend und Schlaf:** siehe Protokoll P6 „Schlaf", Abend-Anker.
 
-*[Lücke für Stefan: Was bei Bildschirm und Spielen nachweislich hilft, steht noch nicht geprüft in der Wissensbasis.]*
-
 ## 3.7 Glücksspiel: ein Ausblick {#gluecksspiel}
 
 Beim Glücksspiel tragen wenige Spieler den größten Teil des Geldes. In Norwegen verloren die obersten 10 von 100 Spielern mehr als die Hälfte aller Einsätze (PMID 40143939). In Finnland brachten 4 von 100 die Hälfte der Ausgaben (PMID 34606033). Darum passt eine niedrige Zahl in der Bevölkerung zu vollen Automaten. <!-- kb: Z1038 -->
 
 Riskanter Alkohol-Konsum, seelische Belastung und harte Lebenslagen gehen oft mit Glücksspiel-Problemen einher (PMID 29312056). Spielhallen, Wettbüros und Alkohol-Läden liegen häufiger in ärmeren Vierteln (PMID 29747132). <!-- kb: Z1039 -->
 
-*[Lücke für Stefan: Eine deutsche Zahl und geprüfte Hilfe-Wege fehlen noch. Das Kapitel bleibt darum ein Ausblick.]*
+::: autor
+**Praxiserfahrung**
+
+Ich habe selbst wenig Erfahrung mit Glücksspiel, erinnere mich aber gut an ein Interview mit einem früher schwer Spielsüchtigen. Er hatte einen Mentor gefunden, der ihn nüchtern und am Tag in eine der dunklen Automaten-Spelunken mitnahm. Der Anblick der Menschen im kalten Rauch, wie hypnotisiert an die Blinklichter gefesselt, machte ihm schlagartig klar: Das ist eine Sucht, mit der er sprichwörtlich sein Leben verspielt. Zu seinem Erstaunen hatte es nicht einmal den Unterhaltungswert eines Casino-Abends.
+:::
+
+<!-- kb: autor -->
 
 # 4. Dabeibleiben {#stufe-5}
 
@@ -272,12 +312,11 @@ Wie du mit Bewegung klein anfängst, steht in Protokoll P5 „Bewegung im Alltag
 - **Bewegung und Trinkmenge:** Ob regelmäßige Bewegung die Trinkmenge senkt, ist nicht eindeutig. Gut belegt ist, dass sie im Moment des Verlangens und bei der Stimmung hilft, und das ist Grund genug. <!-- kb: Z639, Z633 -->
 - **Cannabis statt Alkohol:** Studien finden Ersatz und Mehr-Konsum (PMID 32648806). <!-- kb: Z1032 -->
 - **Pause von sozialen Medien:** leicht günstig für die Stimmung, für Stress und Zufriedenheit bisher nicht (PMID 39280291). <!-- kb: Z1036 -->
-- **Rauchstopp zugleich mit dem Alkohol-Stopp:** meist ohne Nachteil, ein großer Versuch fand es schlechter (PMID 27878808, 15700504). <!-- kb: Z1186 -->
+- **Rauchstopp zugleich mit dem Alkohol-Stopp:** siehe Rahmen, Punkt 4. <!-- kb: Z1186 -->
 
 **Bisher ohne Nachweis für dieses Ziel**
 
 - **Regelmäßiger Sport für die Aufhör-Rate beim Rauchen:** In 24 Versuchen mit 7 279 Personen stieg sie dadurch nicht (PMID 31684691). <!-- kb: Z570 -->
-- **Kaffee für mehr Leistung:** Bei täglichem Kaffee hebt er vor allem den Entzug über Nacht auf (PMID 23108937). <!-- kb: Z868 -->
 - **Weniger Zucker, damit Süßes weniger lockt:** Süßes schmeckt stärker, die Vorliebe blieb in einem kleinen Versuch gleich (PMID 26607941). <!-- kb: Z1031 -->
 - **Achtsamkeits-Programme beim Rauchstopp:** In 21 Studien waren sie so gut wie eine gleich aufwendige Begleitung, aber nicht besser (PMID 35420700). <!-- kb: Z573 -->
 - **Johanniskraut beim Rauchstopp:** in einem Versuch mit 118 Personen ohne Vorteil (PMID 20590478). **Lobelin:** bisher nicht belegt (PMID 10796490). <!-- kb: Z578, Z580 -->
@@ -287,24 +326,11 @@ Wie du mit Bewegung klein anfängst, steht in Protokoll P5 „Bewegung im Alltag
 **Was Studien anders zeigen, als man oft hört**
 
 - **Scham nach dem Ausrutscher:** In der genauesten Erhebung sagte das schlechte Gefühl nichts voraus. Das Aufgeben sagte den Rückfall voraus (PMID 21787035). <!-- kb: I188, P012 -->
-- **„Wer aufhört, rutscht in etwas anderes":** Das ist nicht die Regel. Mehr gefährdet sind Jüngere, Männer, Menschen mit schwerem Verlauf und seelisch Vorbelastete (PMID 34536796). <!-- kb: Z167 -->
 - **Der Entzug allein ändert den Verlauf selten.** In einer deutschen Studie war mehr als die Hälfte nach drei Monaten wieder rückfällig (PMID 15021924). Für die Zeit danach gibt es geprüfte Hilfen. Frag danach. <!-- kb: Z190 -->
 
 **Noch nicht untersucht:** Gewürznelke, Baldrian, Ginseng, Süßholz, Ingwer, grüner Tee und Rooibos beim Rauchstopp. Ob entkoffeinierter Kaffee die guten Zusammenhänge von Kaffee behält. Ob schrittweises Koffein-Verringern besser ist als plötzliches. <!-- kb: Z582, Z869, Z863 -->
 
-# Praxiserfahrung: Notiz des Autors {#notiz-des-autors}
-
-::: autor
-*Dieser Abschnitt gehört Stefan. Er schreibt ihn selbst. Als Rohstoff stehen hier nur Sätze, die er im Projekt schon gesagt hat:*
-
-- Niemand entscheidet sich, Raucher zu werden.
-- Sucht sucht.
-- Der Zug zum Rausch ist nicht die Krankheit, sondern eine fehlgeleitete Form von etwas Älterem.
-:::
-
-<!-- kb: autor -->
-
-# Was trägt {#was-traegt}
+# Merksätze {#was-traegt}
 
 ::: autor
 Die Tür öffnet weniger der erste Schluck als der Gedanke danach: Jetzt ist es eh egal. Die Tür bleibt zu, solange du sie nicht aufmachst, und sie lässt sich wieder schließen. Die Bibel sagt es so: „Denn der Gerechte fällt siebenmal und steht wieder auf" (Sprüche 24,16). Gezählt wird nicht das Fallen, sondern das Aufstehen.
@@ -328,7 +354,7 @@ Diese Fragen kannst du mitnehmen. Sie sind für alle Leser gleich.
 **Zum Rauchen:**
 
 7. Welche Hilfe passt für mich, wenn Nikotin-Ersatz allein nicht gereicht hat? <!-- kb: I147, Z565 -->
-8. Ich höre gerade mit dem Trinken auf. Wann ist ein guter Zeitpunkt für den Rauchstopp? <!-- kb: Z198 -->
+8. Ich höre gerade mit dem Trinken auf. Passt der Rauchstopp jetzt dazu oder besser einige Wochen später? <!-- kb: Z198, Z1186 -->
 
 **Zum Koffein:**
 
@@ -413,7 +439,7 @@ Für Kaffee, Alkohol und Rauchen folgt je ein eigenes Unter-Protokoll. Bewegung 
 
 # Quellen und Stand {#quellen-und-stand}
 
-Stand: Dezember 2026, Fassung 0.95. Die Aussagen stammen aus der geprüften Wissensbasis des Projekts (Version v57o). Jede Zahl nennt, an wem und wie gemessen wurde. „Noch nicht untersucht“ ist kein Ergebnis in die eine oder andere Richtung.
+Stand: Dezember 2026, Fassung 1.0. Die Aussagen stammen aus der geprüften Wissensbasis des Projekts (Version v57o). Jede Zahl nennt, an wem und wie gemessen wurde. „Noch nicht untersucht“ ist kein Ergebnis in die eine oder andere Richtung.
 
 **Leitlinien**
 
