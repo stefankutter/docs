@@ -266,7 +266,7 @@ Riskanter Alkohol-Konsum, seelische Belastung und harte Lebenslagen gehen oft mi
 ::: autor
 **Praxiserfahrung**
 
-Ich habe selbst wenig Erfahrung mit Glücksspiel, erinnere mich aber gut an ein Interview mit einem früher schwer Spielsüchtigen. Er hatte einen Mentor gefunden, der ihn nüchtern und am Tag in eine der dunklen Automaten-Spelunken mitnahm. Der Anblick der Menschen im kalten Rauch, wie hypnotisiert an die Blinklichter gefesselt, machte ihm schlagartig klar: Das ist eine Sucht, mit der er sprichwörtlich sein Leben verspielt. Zu seinem Erstaunen hatte es nicht einmal den Unterhaltungswert eines Casino-Abends.
+Ich habe selbst wenig Erfahrung mit Glücksspiel, erinnere mich aber gut an ein Interview mit einem früher schwer Spielsüchtigen. Er hatte einen Mentor gefunden, der ihn nüchtern und am Tag in eine der dunklen Automaten-Spelunken mitnahm. Der Anblick der Menschen im kalten Rauch, wie hypnotisiert an die Blinklichter gefesselt, machte ihm schlagartig klar: Das ist eine Sucht, mit der er sprichwörtlich sein Leben verspielt. Was ihn schockierte: Von Spielfreude war dort nichts zu spüren.
 :::
 
 <!-- kb: autor -->
@@ -337,6 +337,16 @@ Die Tür öffnet weniger der erste Schluck als der Gedanke danach: Jetzt ist es 
 :::
 
 <!-- kb: P012 -->
+
+# Zusammenfassung und Ausblick {#ausblick}
+
+Jedes Mittel hat eine Aufgabe übernommen. Darum trägt das Wegnehmen allein selten, und der Umbau der Auslöser mehr. Der Weg ist für alle Kapitel gleich: zuerst die Sicherheit klären, eine Woche hinschauen, einen großen Schritt zur Zeit gehen, den Abend vorher vergeben und für den Ausrutscher einen Plan für denselben Tag haben. Das meiste kehrt sich um, oft schon in Wochen.
+
+Für Kaffee, Alkohol und Rauchen folgt je ein eigenes Unter-Protokoll. Bewegung als Stütze steht in Protokoll P5, der Schlaf in den ersten Monaten in Protokoll P6.
+
+```{=opendocument}
+<text:p text:style-name="Seitenumbruch"/>
+```
 
 # Mit der Praxis sprechen {#mit-der-praxis}
 
@@ -430,12 +440,6 @@ Nach einem Ausrutscher tue ich am selben Tag: ..................................
 ```{=opendocument}
 <text:p text:style-name="Seitenumbruch"/>
 ```
-
-# Zusammenfassung und Ausblick {#ausblick}
-
-Jedes Mittel hat eine Aufgabe übernommen. Darum trägt das Wegnehmen allein selten, und der Umbau der Auslöser mehr. Der Weg ist für alle Kapitel gleich: zuerst die Sicherheit klären, eine Woche hinschauen, einen großen Schritt zur Zeit gehen, den Abend vorher vergeben und für den Ausrutscher einen Plan für denselben Tag haben. Das meiste kehrt sich um, oft schon in Wochen.
-
-Für Kaffee, Alkohol und Rauchen folgt je ein eigenes Unter-Protokoll. Bewegung als Stütze steht in Protokoll P5, der Schlaf in den ersten Monaten in Protokoll P6.
 
 # Quellen und Stand {#quellen-und-stand}
 

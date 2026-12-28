@@ -198,6 +198,16 @@ Das sind Beobachtungen an Gruppen. Sie sagen nichts über dich als Einzelnen vor
 
 <!-- kb: autor -->
 
+# Zusammenfassung und Ausblick {#ausblick}
+
+Der größte Gewinn liegt im Schritt von nichts zu etwas. Zehn Minuten Gehen nach dem Essen sind der Anfang, dann kommen mehr zügige Schritte, zweimal pro Woche Kraft mit Gleichgewicht und das Aufrichten am Morgen. Feste Plätze im Tag tragen besser als gute Vorsätze.
+
+Wer gerade etwas ablegt, findet den Weg dazu in Protokoll P4. Der Schlaf steht in Protokoll P6.
+
+```{=opendocument}
+<text:p text:style-name="Seitenumbruch"/>
+```
+
 # Mit der Praxis sprechen {#mit-der-praxis}
 
 Diese Fragen kannst du mitnehmen. Sie sind für alle Leser gleich. Ein Extra-Termin ist meistens nicht nötig, der nächste geplante reicht.
@@ -259,12 +269,6 @@ Woche vom ..................... bis .....................   Mein fester Platz im
 ```{=opendocument}
 <text:p text:style-name="Seitenumbruch"/>
 ```
-
-# Zusammenfassung und Ausblick {#ausblick}
-
-Der größte Gewinn liegt im Schritt von nichts zu etwas. Zehn Minuten Gehen nach dem Essen sind der Anfang, dann kommen mehr zügige Schritte, zweimal pro Woche Kraft mit Gleichgewicht und das Aufrichten am Morgen. Feste Plätze im Tag tragen besser als gute Vorsätze.
-
-Wer gerade etwas ablegt, findet den Weg dazu in Protokoll P4. Der Schlaf steht in Protokoll P6.
 
 # Quellen und Stand {#quellen-und-stand}
 

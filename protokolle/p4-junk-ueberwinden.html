@@ -13,7 +13,7 @@ h1,h2,.haupt{font-family:"Cambria","Caladea","Liberation Serif",Georgia,serif;co
 .unter{font-size:1.1rem;color:var(--tinte)}
 .stand{font-size:.85rem;color:var(--grau);margin-top:8px}
 h1{font-size:1.6rem;margin:1.5em 0 .4em;break-after:avoid;border-bottom:1px solid var(--linie);padding-bottom:3px}
-h2{font-size:1.2rem;margin:1.3em 0 .35em;break-after:avoid}
+h2{font-size:1.4rem;margin:1.3em 0 .35em;break-after:avoid}
 p{margin:0 0 .65em}
 ul,ol{margin:0 0 .7em;padding-left:1.4em}
 li{margin-bottom:.3em}
@@ -29,8 +29,16 @@ table{border-collapse:collapse;width:100%;margin:0 0 .9em;font-size:.92rem}
 th,td{border-bottom:1px solid var(--linie);padding:5px 8px;text-align:left;vertical-align:top}
 th{color:var(--gruen);font-weight:700;border-bottom:1.5px solid var(--gruen)}
 tr{break-inside:avoid}
-#quellen-und-stand ~ ul{font-size:.82rem;color:#3d4650}
+#quellen-und-stand ~ ul{font-size:.78rem;line-height:1.35;color:#3d4650}
 footer.lizenz{margin-top:1.6em;padding-top:8px;border-top:1px solid var(--linie);font-size:.8rem;color:var(--grau);text-align:center}
+.umbruch{break-before:page;height:0}
+.umbruch + h1{margin-top:0}
+p,li{orphans:3;widows:3}
+li{break-inside:avoid}
+h1,h2{break-inside:avoid}
+p:has(> strong:only-child){break-after:avoid}
+#mein-plan ~ table th,#mein-plan ~ table td{border:1px solid #9aa3ad;height:2.1em;color:var(--tinte)}
+#mein-plan ~ p{margin-bottom:1em}
 </style></head><body>
 <header class="titel">
 <div class="reihe">Praxisprotokoll Nr. 4 (P4)</div>
@@ -531,8 +539,8 @@ einen Mentor gefunden, der ihn nüchtern und am Tag in eine der dunklen
 Automaten-Spelunken mitnahm. Der Anblick der Menschen im kalten Rauch,
 wie hypnotisiert an die Blinklichter gefesselt, machte ihm schlagartig
 klar: Das ist eine Sucht, mit der er sprichwörtlich sein Leben
-verspielt. Zu seinem Erstaunen hatte es nicht einmal den
-Unterhaltungswert eines Casino-Abends.</p>
+verspielt. Was ihn schockierte: Von Spielfreude war dort nichts zu
+spüren.</p>
 </div>
 <!-- kb: autor -->
 <h1 id="stufe-5">4. Dabeibleiben</h1>
@@ -689,6 +697,19 @@ Gerechte fällt siebenmal und steht wieder auf" (Sprüche 24,16). Gezählt
 wird nicht das Fallen, sondern das Aufstehen.</p>
 </div>
 <!-- kb: P012 -->
+<h1 id="ausblick">Zusammenfassung und Ausblick</h1>
+<p>Jedes Mittel hat eine Aufgabe übernommen. Darum trägt das Wegnehmen
+allein selten, und der Umbau der Auslöser mehr. Der Weg ist für alle
+Kapitel gleich: zuerst die Sicherheit klären, eine Woche hinschauen,
+einen großen Schritt zur Zeit gehen, den Abend vorher vergeben und für
+den Ausrutscher einen Plan für denselben Tag haben. Das meiste kehrt
+sich um, oft schon in Wochen.</p>
+<p>Für Kaffee, Alkohol und Rauchen folgt je ein eigenes Unter-Protokoll.
+Bewegung als Stütze steht in Protokoll P5, der Schlaf in den ersten
+Monaten in Protokoll P6.</p>
+<div class="umbruch">
+
+</div>
 <h1 id="mit-der-praxis">Mit der Praxis sprechen</h1>
 <p>Diese Fragen kannst du mitnehmen. Sie sind für alle Leser gleich.</p>
 <p><strong>Zum Alkohol:</strong></p>
@@ -799,6 +820,9 @@ Mittel, deren Spiegel vom Rauchen oder vom Aufhören abhängt, auf Wirkung
 und Nebenwirkung überwachen und die Dosis anpassen; genannt sind
 Clozapin, Olanzapin, Theophyllin und Warfarin. Die Umstellung des Abbaus
 läuft binnen Tagen (PMID 15289794). <!-- kb: Z1181 --></p>
+</div>
+<div class="umbruch">
+
 </div>
 <h1 id="mein-plan">Mein Plan: zum Ausdrucken</h1>
 <p>Mein großer Schritt gerade: ........................................
@@ -934,16 +958,9 @@ hat</strong></p>
 </tr>
 </tbody>
 </table>
-<h1 id="ausblick">Zusammenfassung und Ausblick</h1>
-<p>Jedes Mittel hat eine Aufgabe übernommen. Darum trägt das Wegnehmen
-allein selten, und der Umbau der Auslöser mehr. Der Weg ist für alle
-Kapitel gleich: zuerst die Sicherheit klären, eine Woche hinschauen,
-einen großen Schritt zur Zeit gehen, den Abend vorher vergeben und für
-den Ausrutscher einen Plan für denselben Tag haben. Das meiste kehrt
-sich um, oft schon in Wochen.</p>
-<p>Für Kaffee, Alkohol und Rauchen folgt je ein eigenes Unter-Protokoll.
-Bewegung als Stütze steht in Protokoll P5, der Schlaf in den ersten
-Monaten in Protokoll P6.</p>
+<div class="umbruch">
+
+</div>
 <h1 id="quellen-und-stand">Quellen und Stand</h1>
 <p>Stand: Dezember 2026, Fassung 1.0. Die Aussagen stammen aus der
 geprüften Wissensbasis des Projekts (Version v57o). Jede Zahl nennt, an

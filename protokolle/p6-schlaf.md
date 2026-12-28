@@ -202,6 +202,16 @@ Einschlafen heißt auch, das loszulassen, was tagsüber festgehalten wurde. Inne
 
 <!-- kb: autor -->
 
+# Zusammenfassung und Ausblick {#ausblick}
+
+Schlaf lässt sich nicht erzwingen, aber vorbereiten. Vierzehn Nächte Tagebuch zeigen, ob es ums Einschlafen oder ums Durchschlafen geht. Dann kommen die feste Aufstehzeit mit Morgenlicht, der letzte Kaffee am frühen Nachmittag und ein Abend, der den Tag abschließt. Reicht das nicht, ist das Schlaf-Programm das Verfahren mit den besten Belegen.
+
+Bewegung am Tag steht in Protokoll P5. Wer abends etwas zum Abschalten braucht, findet den Weg dazu in Protokoll P4.
+
+```{=opendocument}
+<text:p text:style-name="Seitenumbruch"/>
+```
+
 # Mit der Praxis sprechen {#mit-der-praxis}
 
 Diese Fragen kannst du mitnehmen. Sie sind für alle Leser gleich.
@@ -261,12 +271,6 @@ Nach 14 Nächten: Mein Thema ist eher  ☐ Einschlafen   ☐ Durchschlafen
 ```{=opendocument}
 <text:p text:style-name="Seitenumbruch"/>
 ```
-
-# Zusammenfassung und Ausblick {#ausblick}
-
-Schlaf lässt sich nicht erzwingen, aber vorbereiten. Vierzehn Nächte Tagebuch zeigen, ob es ums Einschlafen oder ums Durchschlafen geht. Dann kommen die feste Aufstehzeit mit Morgenlicht, der letzte Kaffee am frühen Nachmittag und ein Abend, der den Tag abschließt. Reicht das nicht, ist das Schlaf-Programm das Verfahren mit den besten Belegen.
-
-Bewegung am Tag steht in Protokoll P5. Wer abends etwas zum Abschalten braucht, findet den Weg dazu in Protokoll P4.
 
 # Quellen und Stand {#quellen-und-stand}
 

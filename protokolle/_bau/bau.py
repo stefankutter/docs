@@ -86,7 +86,9 @@ def main():
     kopf, text = kopf_und_text(pfad)
     liste, fehlt = quellen(text, pool)
     text = text.replace("{{QUELLEN}}", liste)
-    rumpf = subprocess.run(["pandoc", "-f", "markdown+fenced_divs-smart", "-t", "html5"], input=text, capture_output=True, text=True, check=True).stdout
+    # Seitenumbrueche gelten fuer beide Ausgaben: in der .odt als Absatz-Stil, im HTML/PDF als Klasse
+    text_html = text.replace('```{=opendocument}\n<text:p text:style-name="Seitenumbruch"/>\n```', '<div class="umbruch"></div>')
+    rumpf = subprocess.run(["pandoc", "-f", "markdown+fenced_divs-smart", "-t", "html5"], input=text_html, capture_output=True, text=True, check=True).stdout
     css = open(os.path.join(HIER, "stil.css"), encoding="utf-8").read()
     e = html.escape
     seite = f"""<!DOCTYPE html>

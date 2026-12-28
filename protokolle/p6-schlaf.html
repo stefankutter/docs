@@ -13,7 +13,7 @@ h1,h2,.haupt{font-family:"Cambria","Caladea","Liberation Serif",Georgia,serif;co
 .unter{font-size:1.1rem;color:var(--tinte)}
 .stand{font-size:.85rem;color:var(--grau);margin-top:8px}
 h1{font-size:1.6rem;margin:1.5em 0 .4em;break-after:avoid;border-bottom:1px solid var(--linie);padding-bottom:3px}
-h2{font-size:1.2rem;margin:1.3em 0 .35em;break-after:avoid}
+h2{font-size:1.4rem;margin:1.3em 0 .35em;break-after:avoid}
 p{margin:0 0 .65em}
 ul,ol{margin:0 0 .7em;padding-left:1.4em}
 li{margin-bottom:.3em}
@@ -29,8 +29,16 @@ table{border-collapse:collapse;width:100%;margin:0 0 .9em;font-size:.92rem}
 th,td{border-bottom:1px solid var(--linie);padding:5px 8px;text-align:left;vertical-align:top}
 th{color:var(--gruen);font-weight:700;border-bottom:1.5px solid var(--gruen)}
 tr{break-inside:avoid}
-#quellen-und-stand ~ ul{font-size:.82rem;color:#3d4650}
+#quellen-und-stand ~ ul{font-size:.78rem;line-height:1.35;color:#3d4650}
 footer.lizenz{margin-top:1.6em;padding-top:8px;border-top:1px solid var(--linie);font-size:.8rem;color:var(--grau);text-align:center}
+.umbruch{break-before:page;height:0}
+.umbruch + h1{margin-top:0}
+p,li{orphans:3;widows:3}
+li{break-inside:avoid}
+h1,h2{break-inside:avoid}
+p:has(> strong:only-child){break-after:avoid}
+#mein-plan ~ table th,#mein-plan ~ table td{border:1px solid #9aa3ad;height:2.1em;color:var(--tinte)}
+#mein-plan ~ p{margin-bottom:1em}
 </style></head><body>
 <header class="titel">
 <div class="reihe">Praxisprotokoll Nr. 6 (P6)</div>
@@ -425,6 +433,17 @@ bestürzt, sei auch nicht furchtsam."</li>
 <p><em>Wortlaut nach der Elberfelder Übersetzung von 1905.</em></p>
 </div>
 <!-- kb: autor -->
+<h1 id="ausblick">Zusammenfassung und Ausblick</h1>
+<p>Schlaf lässt sich nicht erzwingen, aber vorbereiten. Vierzehn Nächte
+Tagebuch zeigen, ob es ums Einschlafen oder ums Durchschlafen geht. Dann
+kommen die feste Aufstehzeit mit Morgenlicht, der letzte Kaffee am
+frühen Nachmittag und ein Abend, der den Tag abschließt. Reicht das
+nicht, ist das Schlaf-Programm das Verfahren mit den besten Belegen.</p>
+<p>Bewegung am Tag steht in Protokoll P5. Wer abends etwas zum
+Abschalten braucht, findet den Weg dazu in Protokoll P4.</p>
+<div class="umbruch">
+
+</div>
 <h1 id="mit-der-praxis">Mit der Praxis sprechen</h1>
 <p>Diese Fragen kannst du mitnehmen. Sie sind für alle Leser gleich.</p>
 <ol type="1">
@@ -481,6 +500,9 @@ Gesamt-Schlafzeit, Latenz plus 9 Minuten, weniger Tiefschlaf (24
 Studien; PMID 36870101). Bewegung: PSQI minus 2,19 Punkte nach
 mindestens zwei Monaten, Latenz und Dauer ohne Unterschied (PMID
 34163383). <!-- kb: Z864, Z445 --></p>
+</div>
+<div class="umbruch">
+
 </div>
 <h1 id="mein-plan">Mein Schlaf-Tagebuch: 14 Nächte zum Ausdrucken</h1>
 <p>Jeden Morgen ausfüllen. Meine feste Aufstehzeit: ..................
@@ -637,14 +659,9 @@ Letzter Kaffee bis: ..................</p>
 </table>
 <p>Nach 14 Nächten: Mein Thema ist eher ☐ Einschlafen ☐
 Durchschlafen</p>
-<h1 id="ausblick">Zusammenfassung und Ausblick</h1>
-<p>Schlaf lässt sich nicht erzwingen, aber vorbereiten. Vierzehn Nächte
-Tagebuch zeigen, ob es ums Einschlafen oder ums Durchschlafen geht. Dann
-kommen die feste Aufstehzeit mit Morgenlicht, der letzte Kaffee am
-frühen Nachmittag und ein Abend, der den Tag abschließt. Reicht das
-nicht, ist das Schlaf-Programm das Verfahren mit den besten Belegen.</p>
-<p>Bewegung am Tag steht in Protokoll P5. Wer abends etwas zum
-Abschalten braucht, findet den Weg dazu in Protokoll P4.</p>
+<div class="umbruch">
+
+</div>
 <h1 id="quellen-und-stand">Quellen und Stand</h1>
 <p>Stand: Dezember 2026, Fassung 0.95. Die Aussagen stammen aus der
 geprüften Wissensbasis des Projekts (Version v57o). Jede Zahl nennt, an
