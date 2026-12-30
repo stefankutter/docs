@@ -175,11 +175,9 @@ Sie sind ein Zusatz zu den Stufen, kein Ersatz.
 
 **Der Bettpartner ist ein eigener Faktor.** In einer kleinen Laborstudie hatten Paare beim gemeinsamen Schlafen rund 10 Prozent mehr Traumschlaf als allein. Es geht nicht nur um Schnarchen, sondern auch um Temperatur, Bewegung, Rhythmus und das Gefühl von Sicherheit. <!-- kb: E201 -->
 
-# Praxiserfahrung: Notiz des Autors {#notiz-des-autors}
+# Kernideen des Autors {#notiz-des-autors}
 
 ::: autor
-*Dieser Abschnitt gehört Stefan. Er schreibt ihn selbst. Als Rohstoff stehen hier nur Dinge, die er im Projekt schon gesagt oder gewählt hat:*
-
 - Der Bettpartner als eigener Faktor für den Schlaf.
 - Tagesgefühl ist nicht Tageswert: Ein schlechter Abend sagt wenig darüber, was die Routinen gesät haben.
 :::
@@ -189,8 +187,6 @@ Sie sind ein Zusatz zu den Stufen, kein Ersatz.
 # Was trägt {#was-traegt}
 
 ::: autor
-*Der geistliche Teil. Satz und Verse sind die, die Stefan am 7.12. für den Schlaf freigegeben hat.*
-
 Einschlafen heißt auch, das loszulassen, was tagsüber festgehalten wurde. Innerer Friede und ein ruhiges Gewissen helfen dabei sicherlich. Und ich war erstaunt, in der Bibel zu lesen, dass ruhiger Schlaf und wahrer Friede eine göttliche Gnade sind.
 
 - Psalm 4,8: „In Frieden werde ich sowohl mich niederlegen als auch schlafen; denn du, Jehova, allein lässest mich in Sicherheit wohnen."
