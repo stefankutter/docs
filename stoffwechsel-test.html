@@ -260,7 +260,7 @@
     <div id="trapWrap"></div>
     <div class="scores" id="scores"></div>
     <p id="scoreNote"></p>
-    <div class="result-band" id="resultBand"><div class="kicker" id="resKicker">Haupttyp</div><h2 id="resTitle"></h2><div class="conf" id="resConf"></div></div>
+    <div class="result-band" id="resultBand"><div class="kicker" id="resKicker">Muster, das am ehesten passt</div><h2 id="resTitle"></h2><div class="conf" id="resConf"></div></div>
     <div class="result-body" id="resBody"></div>
     <div class="card" id="consumptionCard"></div>
     <div class="card" id="supportCard"></div>
@@ -482,7 +482,7 @@ function score(){
   var flags=[];
   if(primary==="over"&&nt.dom==="sero")flags.push("Motor sagt Über, Gefühl sagt ↓Serotonin – passt selten. Testen.");
   if(primary==="over"&&hi.H>=60)flags.push("Histamin HOCH, aber Über sagt niedriges Histamin voraus – eher Mastzell-/DAO-Thema. Vollblut-Histamin testen.");
-  if(py.soft&&primary!=="primer")flags.push("Fundament zuerst: Pyrrol-Signale mäßig erhöht. Vor typ-spezifischen Schritten sinnvoll: Zink+B6 als sanfte Basis.");
+  if(py.soft&&primary!=="primer")flags.push("Fundament zuerst: Pyrrol-Signale mäßig erhöht. Vor muster-spezifischen Schritten sinnvoll: Zink+B6 als sanfte Basis.");
   var conf;
   if(primary==="primer")conf=py.zinc?"Hoch (objektive Zink-Reaktion)":"Mittel–hoch";
   else if(primary==="mixed")conf="Niedrig – bewusst so; erst Labor";
@@ -496,7 +496,7 @@ function traps(s){
   var out=[],ph1=iv("ph1"),ph2=iv("ph2"),ph3=iv("ph3"),ph4=iv("ph4"),phN=iv("phN");
   if(ph1===2||(ph1===1&&s.hi.H>=55)||s.hi.H>=70) out.push({color:"var(--hist)",title:"Histamin-Mastzell-Falle",
     fix:"<b>Sofort-Bremse:</b> Quercetin 250–500&nbsp;mg + Vitamin&nbsp;C + Omega-3 (stabilisiert Mastzell-Wände). Frisch statt aufgewärmt.",
-    gut:"keine Fermente (Sauerkraut, Kefir), keine Knochenbrühe. Probiotika <b>nur histaminabbauend</b>: <i>B. infantis/longum, L. rhamnosus, L. plantarum</i> (kurbelt DAO an); hingegen meiden: <i>L. casei, L. reuteri, L. bulgaricus</i>. <span class=\"ebtag eb\">SOLIDE</span>",
+    gut:"keine Fermente (Sauerkraut, Kefir), keine Knochenbrühe. Probiotika nach einzelnen Stämmen wählen: am ehesten <i>L. plantarum</i>; <i>B. infantis/longum</i> gelten als unbedenklich, sind dafür aber kaum untersucht; hingegen meiden: <i>L. casei, L. reuteri, L. bulgaricus</i> (bilden Histamin). Belegt ist die Histamin-Senkung im Lebensmittel, nicht bei Beschwerden am Menschen. <span class=\"ebtag model\">vorläufig belegt</span>",
     test:"Zuerst 72-h-Elimination (aussagekräftiger als DAO); optional Vollblut-Histamin."});
   if(ph2===2||ph2===1||phN===2||phN===1) out.push({color:"var(--sulf)",title:"Sulfit-Schwefel-Falle",
     fix:"<b>Sofort-Bremse:</b> Molybdän (~150&nbsp;µg) als Zündschlüssel für SUOX. <b>NAC weglassen</b> – eskaliert hier oft. <b>Nitrat/NO-Booster</b> (viel Rote Bete/Spinat, gepökeltes Fleisch) meiden – Nitrit blockiert dieselbe SUOX.",
@@ -514,49 +514,49 @@ function traps(s){
 }
 
 var TYPES={
-  primer:{color:"var(--primer)",kicker:"Haupttyp · Sicherheit zuerst",title:"Typischer Zink-Verlust",
+  primer:{color:"var(--primer)",kicker:"Muster, das am ehesten passt · Sicherheit zuerst",title:"Typischer Zink-Verlust",
     body:"Morgens leicht übel / keinen Hunger, kaum Traumerinnerung, Stress macht schnell explosiv.",
     mech:"Ein Nebenprodukt der Blutbildung (HPL) bindet Zink und Vitamin B6 und schwemmt sie über den Urin aus. Zink und B6 sind die gemeinsamen Bausteine für Serotonin, GABA (Beruhigung) und Dopamin (Antrieb) – fehlen beide, hungern alle drei Systeme. Zusätzlich fehlt Zink als physische Bremse am NMDA-Rezeptor (Glutamat). Stress beschleunigt den Verlust. [Modell]",
     step:"Zink + B6 (in P5P-Form), als zeitlich begrenzte Vorbereitung, bevor Methyl-Spender genutzt werden (beugt einer Überaktivierung durch Methyl-Spender vor).",
     gut:"Zink-Carnosin statt L-Glutamin (keine Glutamat-Überlastung) für Leaky Gut. <span class=\"ebtag eb\">SOLIDE</span> Zink-Carnosin",
     test:"Vollblut-Zink + Kupfer:Zink (nicht Serum). Küchen-Test: Zink-Geschmackstest (Zinksulfat im Mund – sofort metallisch = eher versorgt, lange fad = Mangel-Hinweis).",warn:"Zink nicht endlos ohne Kupfer-Kontrolle."},
-  under:{color:"var(--under)",kicker:"Haupttyp · Motor-Zustand",title:"Getriebener Grübler",
+  under:{color:"var(--under)",kicker:"Muster, das am ehesten passt · Motor-Zustand",title:"Getrieben und grübelnd",
     body:"Intensiv, perfektionistisch, innere Anspannung; willensstark, oft Allergien; falls genommen: SSRIs (gängige Antidepressiva, die Serotonin länger wirken lassen) haben dir eher geholfen.",
-    mech:"Folsäure ist hier die Falle. Sie kurbelt epigenetisch die Produktion des Serotonin-Transporters (SERT) an. Mehr Transporter saugen das ohnehin knappe Serotonin schneller aus dem Spalt ab. Ein B-Komplex mit Methylfolat verschlechtert diesen Typ. Methyl-Spender wie SAMe/Methionin drosseln die Transporter-Produktion (mehr Serotonin bleibt aktiv). Untermethylierer bauen zudem Histamin im Gehirn (via HNMT) schlechter ab. [Modell]",
+    mech:"Folsäure ist hier die Falle. Sie kurbelt epigenetisch die Produktion des Serotonin-Transporters (SERT) an. Mehr Transporter saugen das ohnehin knappe Serotonin schneller aus dem Spalt ab. Ein B-Komplex mit Methylfolat verschlechtert dieses Muster. Methyl-Spender wie SAMe/Methionin drosseln die Transporter-Produktion (mehr Serotonin bleibt aktiv). Untermethylierer bauen zudem Histamin im Gehirn (via HNMT) schlechter ab. [Modell]",
     step:"Methyl-Unterstützung (TMG/Methionin), Calcium, Vitamin C; ggf. 5-HTP. Synthetische Folsäure meiden.",
     gut:"Psychobiotika für die Serotonin-Achse (<i>L. plantarum, B. longum</i>) – senken zugleich Histamin. <span class=\"ebtag model\">vorläufig belegt</span>",
     test:"Homocystein (erwartet hoch) + Vollblut-Histamin. Küchen-Test: Reaktion auf aktiven B-Komplex.",warn:"5-HTP niemals mit einem SSRI (Serotonin-Syndrom). TMG niedrig starten."},
-  over:{color:"var(--over)",kicker:"Haupttyp · Motor-Zustand",title:"Aufgedreht",
+  over:{color:"var(--over)",kicker:"Muster, das am ehesten passt · Motor-Zustand",title:"Aufgedreht",
     body:"Eher ängstlich, reiz- und chemikaliensensibel, „kann nicht abschalten“; falls genommen: SSRIs (gängige Antidepressiva) haben dich eher schlechter/aufgedreht gemacht.",
-    mech:"Das Spiegelbild vom Grübler-Typ. Zu viel Methyl-Aktivität blockiert die Transporter-Produktion. Serotonin und Dopamin stauen sich ungepuffert → Reizüberflutung. Folat ist hier die Bremse (hebt die Transporter), Methyl-Spender wirken jedoch als Brandbeschleuniger. Niacin dient als „Methyl-Schwamm“. Histamin wird extrem schnell abgebaut. [Modell]",
+    mech:"Das Spiegelbild vom Grübel-Muster. Zu viel Methyl-Aktivität blockiert die Transporter-Produktion. Serotonin und Dopamin stauen sich ungepuffert → Reizüberflutung. Folat ist hier die Bremse (hebt die Transporter), Methyl-Spender wirken jedoch als Brandbeschleuniger. Niacin dient als „Methyl-Schwamm“. Histamin wird extrem schnell abgebaut. [Modell]",
     step:"Folat/Niacinamid, GABA-Seite (Theanin, Magnesium). TMG/SAMe/Methionin meiden.",
     gut:"Schleimhaut eher trocken → erst mit Demulzenzien (Eibischwurzel/Ulmenrinde) beruhigen, dann Bakterien ansiedeln. <span class=\"ebtag model\">MODELL</span>",
     test:"Homocystein (erwartet niedrig) + Vollblut-Histamin (niedrig). Küchen-Test: Reaktion auf aktiven B-Komplex.",warn:"Niacin nur unretardiert in Mikro-Dosen; retardiert ist lebertoxisch."},
-  copper:{color:"var(--copper)",kicker:"Haupttyp · Motor-Zustand",title:"Hormonelle Turbulenz",
+  copper:{color:"var(--copper)",kicker:"Muster, das am ehesten passt · Motor-Zustand",title:"Hormonelle Turbulenz",
     body:"Eher Angst/Panik und Schlaflosigkeit, insb. nach einem Hormon-Ereignis (Pille/Kupferspirale, Schwangerschaft, Perimenopause); schlechte Stresstoleranz.",
-    mech:"Kupfer treibt genau ein Enzym der Katecholamin-Kette an: Dopamin-Beta-Hydroxylase (DBH). Sie baut Dopamin sehr schnell zu Noradrenalin um. Das Resultat: zu viel Alarm (Noradrenalin), zu wenig Antrieb/Belohnung (Dopamin). Östrogen bindet Kupfer im Körper – deshalb eskaliert dieses Muster oft nach hormonellen Umstellungen. [solide für DBH; Typ-Einordnung Modell]",
+    mech:"Kupfer treibt genau ein Enzym der Katecholamin-Kette an: Dopamin-Beta-Hydroxylase (DBH). Sie baut Dopamin sehr schnell zu Noradrenalin um. Das Resultat: zu viel Alarm (Noradrenalin), zu wenig Antrieb/Belohnung (Dopamin). Östrogen bindet Kupfer im Körper – deshalb eskaliert dieses Muster oft nach hormonellen Umstellungen. [solide für DBH; Muster-Einordnung Modell]",
     step:"Zink/Kupfer-Balance zwingend vor Supplementierung testen.",
     test:"Serum-Kupfer + Coeruloplasmin + Cu:Zn (hier ist Serum richtig – Kupfer ist extrazellulär).",warn:"Kupfer meiden. Zink langsam einschleichen."},
-  lowcat:{color:"var(--lowcat)",kicker:"Haupttyp · Gefühlte Ebene",title:"Leerer Tank",
+  lowcat:{color:"var(--lowcat)",kicker:"Muster, das am ehesten passt · Gefühlte Ebene",title:"Leerer Tank",
     body:"Nicht ängstlich, sondern eher leer – flach, antriebslos, Hirnnebel, Prokrastination (Aufschieberitis); läufst auf Kaffee etc. und sackst ohne Stimulanzien schnell ab.",
     mech:"Chronischer Stress oder eine träge Schilddrüse leeren die Tyrosin-Speicher (Tyrosin → Dopamin → Noradrenalin). Koffein presst nur noch die letzten Tropfen der Botenstoffe heraus, überdeckt das Defizit aber, statt es zu füllen. [solide für Biochemie; Aminosäure-Typisierung: Modell]",
     step:"L-Tyrosin (vormittags), Schlaf & Schilddrüse prüfen; Koffein ausschleichen.",
     gut:"Darmbedingte Schilddrüsen-Dämpfung im Blick behalten (T4→T3-Umwandlung auch im Darm). <span class=\"ebtag model\">MODELL</span>",
     test:"Schilddrüse (TSH, fT3/fT4), Ferritin, B12. Küchen-Test: 5-Tage-Koffein-Rücksetzung.",warn:"Tyrosin hebt den Blutdruck; Vorsicht bei Schilddrüsenüberfunktion. Und: bei Antidepressiva, Wiederaufnahmehemmern (SSRI/SNRI/Dopamin) oder Stimulanzien Aminosäure-Vorstufen vorher ärztlich abklären."},
-  lowgaba:{color:"var(--lowgaba)",kicker:"Haupttyp · Gefühlte Ebene",title:"Überflutet",
+  lowgaba:{color:"var(--lowgaba)",kicker:"Muster, das am ehesten passt · Gefühlte Ebene",title:"Überflutet",
     body:"Körperlich angespannt/steif, überdreht und zugleich erschöpft; Stress staut sich im Körper.",
     mech:"GABA (Bremse) wird aus Glutamat (Gas) gebaut. Fehlt B6, klemmt das GAD-Enzym: Das Gaspedal bleibt gedrückt, die Bremse fehlt. Geschlucktes GABA scheitert oft an der Blut-Hirn-Schranke. L-Theanin und Magnesium stabilisieren den GABA-Tonus verlässlicher, ohne die Schranke überwinden zu müssen. [solide für Blut-Hirn-Schranke; Typisierung Modell]",
     step:"L-Theanin, Magnesium; Fokus auf Atmung und Schlaf.",
     test:"Vollblut-Magnesium als Anhaltspunkt; sonst klinisch. Küchen-Test: Reiz-/Schwefel-Provokation.",warn:""},
-  lowsero:{color:"var(--lowsero)",kicker:"Haupttyp · Gefühlte Ebene",title:"Trübe Stimmung",
+  lowsero:{color:"var(--lowsero)",kicker:"Muster, das am ehesten passt · Gefühlte Ebene",title:"Trübe Stimmung",
     body:"Grüblerisch, negativ, schlechter abends/im Winter, Heißhunger auf Kohlenhydrate zur Beruhigung.",
-    mech:"Tryptophan muss an der Blut-Hirn-Schranke gegen andere Aminosäuren konkurrieren. Kohlenhydrate verändern die Blutzucker/Insulin-Dynamik zugunsten von Tryptophan. Der abendliche Süß-Heißhunger ist reine Selbstmedikation, um Tryptophan ins Gehirn zu schleusen und Serotonin zu bauen. [solide via Wurtman-Effekt; Typ-Einordnung Modell]",
+    mech:"Tryptophan muss an der Blut-Hirn-Schranke gegen andere Aminosäuren konkurrieren. Kohlenhydrate verändern die Blutzucker/Insulin-Dynamik zugunsten von Tryptophan. Der abendliche Süß-Heißhunger ist reine Selbstmedikation, um Tryptophan ins Gehirn zu schleusen und Serotonin zu bauen. [solide via Wurtman-Effekt; Muster-Einordnung Modell]",
     step:"5-HTP oder Tryptophan abends, Lichtexposition.",
     gut:"Psychobiotika für die Serotonin-Achse (<i>L. plantarum, B. longum</i>) – senken zugleich Histamin. <span class=\"ebtag model\">vorläufig belegt</span>",
     test:"Vitamin D, Ferritin, Vollblut-Histamin. Küchen-Test: Kohlenhydrat-Verschiebung.",warn:"5-HTP/Tryptophan nie mit SSRI (Serotonin-Syndrom)."},
-  mixed:{color:"var(--mixed)",kicker:"Haupttyp · Grenzbereich",title:"Gemischt / Grauzone",
+  mixed:{color:"var(--mixed)",kicker:"Muster, das am ehesten passt · Grenzbereich",title:"Gemischt / Grauzone",
     body:"Du findest dich in mehreren Karten/Kategorien wieder, keine passt zu 100%.",
-    mech:"Kein Fehler des Tests. Wenn sich z. B. Symptome/Indikatoren von Über- und Untermethylierern deutlich überlagern, wird hier bewusst „Mischtyp“ als Ergebnis angezeigt – denn ein falsches Protokoll kann mehr Schaden anrichten als das Warten auf Testergebnisse. [solide via Design-Prinzip]",
+    mech:"Kein Fehler des Tests. Wenn sich z. B. Symptome/Indikatoren von Über- und Untermethylierern deutlich überlagern, wird hier bewusst „Mischbild“ als Ergebnis angezeigt – denn ein falsches Protokoll kann mehr Schaden anrichten als das Warten auf Testergebnisse. [solide via Design-Prinzip]",
     step:"Keine Methyl-Spender oder Niacin auf Verdacht. Basis-Unterstützung (Magnesium, Schlaf).",
     test:"Vollblut-Histamin, Homocystein, Cu:Zn.",warn:""}
 };
@@ -564,7 +564,7 @@ function histMod(b){return b==="high"?'<h3>Histamin-Modifikator – HOCH</h3><p>
 var LEVER='<div class="lever-box">🌿 <b>Gratis-Hebel (ohne Pille):</b> Morgenlicht, Bewegung und echter Kontakt/Wärme puffern die Stress-Achse (Cortisol ↓, Oxytocin-vermittelt) – der günstigste Startpunkt überhaupt.</div>';
 
 var REDFLAGS=[
-{id:"rf-sugar",t:"Blutzucker / nächtliche Unterzuckerung",why:"Fällt der Blutzucker nachts unter ~70, heben Adrenalin und Cortisol ihn wieder an – Herzrasen, Schwitzen, Wachwerden. Daten: rund 82% der 3-Uhr-Wacher hatten davor ein Glukose-Tief.",step:"Eiweiß und Fett zum Frühstück statt purer Kohlenhydrate, Mahlzeiten nicht auslassen, ggf. kleiner Eiweiß-Snack vor dem Schlaf; abends schnelle Carbs und Alkohol runter.",test:"Nüchtern-Glukose/HbA1c; wenn möglich 1–2 Wochen Glukose-Sensor (CGM)."},
+{id:"rf-sugar",t:"Blutzucker / nächtliche Unterzuckerung",why:"Fällt der Blutzucker nachts unter ~70, heben Adrenalin und Cortisol ihn wieder an – Herzrasen, Schwitzen, Wachwerden.",step:"Eiweiß und Fett zum Frühstück statt purer Kohlenhydrate, Mahlzeiten nicht auslassen, ggf. kleiner Eiweiß-Snack vor dem Schlaf; abends schnelle Carbs und Alkohol runter.",test:"Nüchtern-Glukose/HbA1c; wenn möglich 1–2 Wochen Glukose-Sensor (CGM)."},
 {id:"rf-hpa",t:"HPA-Achse / zirkadianes Cortisol",why:"„Tired-but-wired“ (angespannt und zugleich müde): die Stress-Achse läuft aus dem Takt. Cortisol ist abends zu hoch und morgens zu flach – der normale Tagesrhythmus ist abgeflacht/verschoben (typische „Burnout-Dynamik“).",step:"Morgenlicht in der ersten Stunde, Eiweiß-Frühstück, Koffein-Stopp ab Mittag, Abend-Runterfahren; Blutzucker stabil halten.",test:"Cortisol-Tagesprofil (Speichel, 4 Punkte) – optional."},
 {id:"rf-iron",t:"Eisen / Ferritin (Restless Legs)",why:"Eisen baut Dopamin; Ferritin unter 50 (Frauen) verdoppelt das Restless-Legs-Risiko. Auch ohne Anämie macht niedriges Ferritin müde.",step:"Ferritin messen lassen (Ziel über 50–75), Eisen mit Vitamin C, getrennt von Kaffee/Calcium; starke Regelblutung im Blick behalten.",test:"Ferritin + Transferrinsättigung."},
 {id:"rf-apnea",t:"Schlafbezogene Atmung (Apnoe / UARS)",why:"75–85% bleiben unerkannt; bei schlanken Frauen zeigt es sich als Insomnie und Müdigkeit statt lautem Schnarchen – oft als Angst oder Perimenopause fehletikettiert. Keine bekannte Supplement-Abhilfe.",step:"Zuerst abklären (Schlaf-Screening). Seiten- statt Rückenlage, freie Nasenatmung, abends kein Alkohol.",test:"Schlaf-Screening / Polygraphie beim Arzt."},
@@ -589,7 +589,7 @@ function renderRedFlags(){
   var hits=REDFLAGS.filter(function(f){var el=document.getElementById(f.id);return el&&el.checked;});
   var cc=carbCard(); if(cc)hits=hits.concat([cc]);
   if(!hits.length)return "";
-  var h='<div class="rf-band"><h2 style="margin:0 0 4px">🚩 Allgemeine gesundheitliche Warnsignale</h2><p class="axis-note" style="margin:0 0 10px">Bevor du deinen Biotyp optimierst – diese laufen quer und sind oft der größere Hebel. Kein Ersatz für ärztliche Abklärung.</p>';
+  var h='<div class="rf-band"><h2 style="margin:0 0 4px">🚩 Allgemeine gesundheitliche Warnsignale</h2><p class="axis-note" style="margin:0 0 10px">Bevor du an deinem Muster arbeitest – diese laufen quer und sind oft der größere Hebel. Kein Ersatz für ärztliche Abklärung.</p>';
   var _p=document.getElementById("rf-pots"),_m=document.getElementById("rf-pem");
   if(_p&&_p.checked&&_m&&_m.checked)h+='<div class="rf-card" style="border-left:4px solid var(--warn)"><h3>Muster-Kombination: Kreislauf + verzögerter Einbruch <span class="ebtag eb">SOLIDE</span></h3><p>Du hast beides angekreuzt – Schwindel/Herzrasen beim Aufstehen <b>und</b> den verzögerten Einbruch. Diese zwei treten häufig gemeinsam auf, besonders nach Infekten (u. a. Long Covid) und im ME/CFS-Umfeld: aufrecht zu stehen ist für den Kreislauf selbst schon eine Belastung.</p><p><b>Reihenfolge:</b> Pacing zuerst – die Belastungsgrenze schützt alles andere. Die Kreislauf-Maßnahmen (Salz, Flüssigkeit, Kompression) unterstützen dabei, ersetzen das Pacing aber nicht.</p><p class="hint"><b>Testen:</b> Steh-Test plus Belastungs-Protokoll; ärztlich abklären lassen.</p></div>';
   hits.forEach(function(f){h+='<div class="rf-card"><h3>'+f.t+' <span class="ebtag eb">SOLIDE</span></h3><p>'+f.why+'</p><p><b>Erster Schritt:</b> '+f.step+'</p><p class="hint"><b>Testen:</b> '+f.test+'</p></div>';});
@@ -635,7 +635,7 @@ var VICE_RISK={
 function viceFlag(vice,primary,histHigh,sulfHigh){var f=(VICE_RISK[vice]&&VICE_RISK[vice][primary])||"";if(vice==="Alkohol"&&histHigh){var h="Alkohol ist Histaminliberator und hemmt DAO – verstärkt genau dein Histamin-Thema.";f=f?(f+" "+h):h;}if(vice==="Alkohol"&&sulfHigh){var sf="Wein/Bier enthalten Sulfit – bei deinem Sulfit-Thema eine mögliche Herzrasen-/Flush-Quelle.";f=f?(f+" "+sf):sf;}return f;}
 function supportCards(primary,cons){
   if(!cons.length)return "";var has=function(v){return cons.some(function(c){return c.v===v;});};var taper=TAPER[primary]||TAPER.mixed;
-  var html='<h2><span class="tag">Unterstützung</span> Wenn du reduzieren willst – für deinen Typ</h2><p class="axis-note"><span class="ebtag eb">SOLIDE</span> Studien · <span class="ebtag model">MODELL</span> Hypothese. Dosen mit Arzt klären.</p><div class="gut-box">📉 <b>Dein Weg (Ersatz-Route zuerst, dann senken):</b> '+taper+'</div>';
+  var html='<h2><span class="tag">Unterstützung</span> Wenn du reduzieren willst – passend zu deinem Muster</h2><p class="axis-note"><span class="ebtag eb">SOLIDE</span> Studien · <span class="ebtag model">MODELL</span> Hypothese. Dosen mit Arzt klären.</p><div class="gut-box">📉 <b>Dein Weg (Ersatz-Route zuerst, dann senken):</b> '+taper+'</div>';
   if(has("Nikotin"))html+='<h3>Nikotin</h3><p><span class="ebtag eb">SOLIDE</span> NAC ~2,4 g/Tag: in Studien weniger Zigaretten/Verlangen (für Sulfit-Empfindliche kann NAC nach hinten losgehen). Mit Nikotinersatz (Pflaster/Kaugummi).</p>';
   if(has("Alkohol")){var alcHeavy=cons.some(function(c){return c.v==="Alkohol"&&c.lvl==="hoch";});html+='<h3>Alkohol</h3>';if(alcHeavy)html+='<div class="warn-box"><b>Zuerst Sicherheit.</b> Täglich/viel? Nicht abrupt aufhören (Krampfanfälle/Delir-Risiko). Ärztlich ausschleichen; Thiamin schützt, stoppt Entzug aber nicht.</div>';html+='<p><span class="ebtag model">MODELL</span> Glutamat/NMDA-Rebound – Magnesium & Schlaf.</p><p class="hint">Schon kleine Mengen Wein/Bier liefern <b>Sulfit</b> (Rotwein zusätzlich <b>Histamin</b>) – das kann Herzrasen/Flush/Kopfweh erklären, unabhängig von der Menge.</p>';}
   if(has("Koffein"))html+='<h3>Koffein</h3><p><span class="ebtag eb">SOLIDE</span> Um 25% alle paar Tage reduzieren; nichts 6 h vor dem Schlaf.</p>';
@@ -713,14 +713,14 @@ function renderResult(){
   var hl=HOOK_LABEL[hookVal()];
   if(hl)body+='<p class="hookline">Zu deinem Punkt „'+hl+'“: Das erklärt sich bei dir am ehesten so —</p>';
   body+=typeCard(s.primary,s);
-  if(s.secondary&&s.secondary!==s.primary){var st=TYPES[s.secondary];body='<div class="sec-box"><b>Nebentyp (gefühlt):</b> '+st.title+'. '+st.body+'</div>'+body;}
+  if(s.secondary&&s.secondary!==s.primary){var st=TYPES[s.secondary];body='<div class="sec-box"><b>Zweites Muster (gefühlt):</b> '+st.title+'. '+st.body+'</div>'+body;}
   s.flags.forEach(function(f){body='<div class="flag-box">'+f+'</div>'+body;});
   var _lead=(iv("ph1")===2?"Histamin/Mastzellen":((iv("ph2")===2||iv("phN")===2)?"Sulfit/Nitrat":((function(){var e=document.getElementById("rf-pots");return !!(e&&e.checked);})()?"POTS/Kreislauf":"")));
   var _weak=(s.primary==="mixed"||/^Niedrig/.test(s.conf)||/^Motor unklar/.test(s.conf));
-  if(_lead&&_weak)body='<div class="flag-box">🎯 <b>Dein stärkstes Einzelsignal: '+_lead+'.</b> Die Biotyp-Einordnung unten ist hier weniger relevant – sieh dir besser zuerst die passende Stolperfalle oben an.</div>'+body;
+  if(_lead&&_weak)body='<div class="flag-box">🎯 <b>Dein stärkstes Einzelsignal: '+_lead+'.</b> Die Muster-Einordnung unten ist hier weniger relevant – sieh dir besser zuerst die passende Stolperfalle oben an.</div>'+body;
   document.getElementById("resBody").innerHTML=body;
   attachLab();
-  var cc=document.getElementById("consumptionCard");if(cons.length){cc.style.display="block";var hiHi=(s.hi.band==="high"),suHi=(iv("ph2")>=1||iv("phN")>=1);cc.innerHTML='<h2><span class="tag">Laster</span> Dein Konsum-Bild</h2>'+cons.map(function(c){var seg="<h3>"+c.v+" – "+c.lvl+"</h3><p>"+c.line+"</p>";var fl=viceFlag(c.v,s.primary,hiHi,suHi);seg+=fl?('<div class="flag-box">⚠️ <b>Für deinen Typ besonders relevant:</b> '+fl+'</div>'):'<p class="ok-note">· Für deinen Typ kein Sonderthema.</p>';return seg;}).join("");}else cc.style.display="none";
+  var cc=document.getElementById("consumptionCard");if(cons.length){cc.style.display="block";var hiHi=(s.hi.band==="high"),suHi=(iv("ph2")>=1||iv("phN")>=1);cc.innerHTML='<h2><span class="tag">Laster</span> Dein Konsum-Bild</h2>'+cons.map(function(c){var seg="<h3>"+c.v+" – "+c.lvl+"</h3><p>"+c.line+"</p>";var fl=viceFlag(c.v,s.primary,hiHi,suHi);seg+=fl?('<div class="flag-box">⚠️ <b>Für dein Muster besonders relevant:</b> '+fl+'</div>'):'<p class="ok-note">· Für dein Muster kein Sonderthema.</p>';return seg;}).join("");}else cc.style.display="none";
   var sc=document.getElementById("supportCard"),sh=supportCards(s.primary,cons);if(sh){sc.style.display="block";sc.innerHTML=sh;}else sc.style.display="none";
   var tc=document.getElementById("tellsCard"),tt=tellsCard();if(tt){tc.style.display="block";tc.innerHTML=tt;}else tc.style.display="none";
   document.getElementById("results").style.display="block";
@@ -763,7 +763,7 @@ function buildChain(s){
 }
 function buildFeedback(full){
   var s=LAST;if(!s)return "";
-  var t="STOFFWECHSEL-FALLEN-SELBSTTEST v2.1 – Rückmeldung\nHaupttyp: "+TYPES[s.primary].title+"\n"+(s.secondary?("Nebentyp: "+TYPES[s.secondary].title+"\n"):"")+"Verlässlichkeit: "+s.conf+"\nPasst: "+(fit||"(k.A.)")+"\nKommentar: "+(document.getElementById("fbText").value||"(leer)");
+  var t="STOFFWECHSEL-FALLEN-SELBSTTEST v2.1 – Rückmeldung\nMuster: "+TYPES[s.primary].title+"\n"+(s.secondary?("Zweites Muster: "+TYPES[s.secondary].title+"\n"):"")+"Verlässlichkeit: "+s.conf+"\nPasst: "+(fit||"(k.A.)")+"\nKommentar: "+(document.getElementById("fbText").value||"(leer)");
   t+="\nHook: "+(hookVal()||"–")+" · Hormon-Ereignis: "+hormVal()+" · Startfragen: Hist "+ivCode("ph1")+" Sulf "+ivCode("ph2")+" Methyl "+ivCode("ph3")+" Pyrrol "+ivCode("ph4")+" Nitrat "+ivCode("phN")+" Carb "+carbTxt();
   t+="\n  (Legende: - unbeantwortet · ? weiß nicht · 0 kein Problem · K nur bei Konzentrat/Kombination · 1 leicht · 2 deutlich)";
   var _a=auditStats();

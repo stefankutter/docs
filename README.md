@@ -13,11 +13,13 @@ Neuigkeiten und Hintergrundartikel erscheinen laufend auf **[stefankutter.de](ht
 | P1 | Mehr Energie im Alltag: Stoffwechsel-Regeneration | [PDF öffnen](https://raw.githubusercontent.com/stefankutter/docs/main/sk_metabolismus_protokoll.pdf) |
 | P2 | Geistig-emotionale Regeneration | [PDF öffnen](https://raw.githubusercontent.com/stefankutter/docs/main/sk_geistig_neuro_Regenerationsprotokoll.pdf) |
 | P3 | Schlüssel-Mineralien für die Regeneration | [PDF öffnen](https://raw.githubusercontent.com/stefankutter/docs/main/sk_mineralien_protokoll.pdf) |
+| P4 | Junk überwinden: Kaffee, Alkohol, Rauchen | [PDF öffnen](https://raw.githubusercontent.com/stefankutter/docs/main/sk_junk_ueberwinden_protokoll.pdf) |
+| P5 | Bewegung im Alltag | [PDF öffnen](https://raw.githubusercontent.com/stefankutter/docs/main/sk_bewegung_im_alltag_protokoll.pdf) |
+| P6 | Schlaf | [PDF öffnen](https://raw.githubusercontent.com/stefankutter/docs/main/sk_schlaf_protokoll.pdf) |
 
-In Vorbereitung:
-- **P4** — Darm-Reparatur (mit Alternativen zu glutamin-betonten Ansätzen)
-- **P5** — Leber, Galle und Detox-Wege
-- **P6** — Parasiten und Überbesiedlungen
+In Vorbereitung, ohne feste Nummer: Darm-Reparatur · Leber, Galle und Detox-Wege · Parasiten und Überbesiedlungen.
+
+Die Protokolle P4 bis P6 liegen als Text mit Quell-Ankern im Ordner [protokolle](./protokolle); die PDFs werden daraus erzeugt.
 
 ---
 
