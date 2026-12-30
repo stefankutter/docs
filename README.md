@@ -25,7 +25,7 @@ Die Protokolle P4 bis P6 liegen als Text mit Quell-Ankern im Ordner [protokolle]
 
 ## Verwandte Projekte
 
-- **[growtainer.org](https://growtainer.org)** — Open-Source-Anbau für Mineraldichte: Bauanleitungen, Substratrechner, 3D-Druck-Files und Microgreens-Praxis. Eigenes Repo unter [github.com/growtainer](https://github.com/growtainer).
+- **[Growtainer](https://github.com/growtainer)** — Open-Source-Anbau für Mineraldichte: Bauanleitungen, Substratrechner, 3D-Druck-Files und Microgreens-Praxis.
 - **[Wandeln im Geist](https://t.me/wandeln_geist)** — Telegram-Kanal mit Audiodateien, Atem-Timern und geistig-spirituellem Begleitmaterial zu den Protokollen.
 
 ---

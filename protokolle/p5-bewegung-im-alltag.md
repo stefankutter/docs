@@ -186,11 +186,9 @@ Das sind Beobachtungen an Gruppen. Sie sagen nichts über dich als Einzelnen vor
 
 **Ein Hinweis für Menschen, die seit Jahrzehnten sehr viel Ausdauer-Sport treiben:** Sie haben häufiger Ablagerungen in den Herzkranzgefäßen. Ob das zu mehr Herzinfarkten führt, ist nicht bekannt (Männer zwischen 45 und 70; PMID 36881712). Bei Herzstolpern ist das eine Frage für die Praxis. <!-- kb: Z649, Z650 -->
 
-# Praxiserfahrung: Notiz des Autors {#notiz-des-autors}
+# Kernideen des Autors {#notiz-des-autors}
 
 ::: autor
-*Dieser Abschnitt gehört Stefan. Er schreibt ihn selbst. Als Rohstoff stehen hier nur Dinge, die er im Projekt schon gesagt oder gewünscht hat:*
-
 - Wenn du Bewegungsdrang spürst, folge ihm.
 - Kraft ohne Studio: Anspannen gegen den eigenen Widerstand, Hausarbeit mit Absicht.
 - Gehen im Gelände, und eine Morgen-Folge aus dem Kletter-Aufwärmen gegen das „Festhalten" unter Stress.
