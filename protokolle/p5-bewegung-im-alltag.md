@@ -1,5 +1,6 @@
 ---
 kennung: P5
+nummer: 4
 nutzen: "Wieder in Gang kommen"
 titel: "Bewegung im Alltag"
 untertitel: "Gehen · Kraft · Gleichgewicht"
@@ -9,7 +10,7 @@ kb_version: "v57o"
 datei: "sk_bewegung_im_alltag_protokoll.pdf"
 ---
 
-**Für wen ist dieses Protokoll?** Für alle, die sich wenig bewegen und klein anfangen wollen, in jedem Alter. Es ist die Basis für viele andere Protokolle. Wer die Prinzipien dahinter vertiefen will, findet die geistig-emotionale Seite in Protokoll P2, dem „Geistig-Emotionalen Regenerationsprotokoll".
+**Für wen ist dieses Protokoll?** Für alle, die sich wenig bewegen und klein anfangen wollen, in jedem Alter. Es ist die Basis für viele andere Protokolle. Wer die Prinzipien dahinter vertiefen will, findet die geistig-emotionale Seite im Protokoll „Neuro-Balance", dem „Geistig-Emotionalen Regenerationsprotokoll".
 
 ::: hinweis
 **Wichtiger Hinweis:** Dieses Dokument ist eine Informationsgrundlage für das Gespräch mit deiner Praxis. Es ersetzt keinen ärztlichen Rat. Lies zuerst den Abschnitt „Erst klären". Ein verordnetes Mittel wird nie auf eigene Faust abgesetzt oder umgestellt.
@@ -200,7 +201,7 @@ Das sind Beobachtungen an Gruppen. Sie sagen nichts über dich als Einzelnen vor
 
 Der größte Gewinn liegt im Schritt von nichts zu etwas. Zehn Minuten Gehen nach dem Essen sind der Anfang, dann kommen mehr zügige Schritte, zweimal pro Woche Kraft mit Gleichgewicht und das Aufrichten am Morgen. Feste Plätze im Tag tragen besser als gute Vorsätze.
 
-Wer gerade etwas ablegt, findet den Weg dazu in Protokoll P4. Der Schlaf steht in Protokoll P6.
+Wer gerade etwas ablegt, findet den Weg dazu im Protokoll „Junk überwinden". Der Schlaf steht im Protokoll „Schlaf".
 
 ```{=opendocument}
 <text:p text:style-name="Seitenumbruch"/>
