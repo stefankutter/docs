@@ -1,5 +1,6 @@
 ---
 kennung: P6
+nummer: 3
 nutzen: "Ruhiger durch die Nacht"
 titel: "Schlaf"
 untertitel: "Einschlafen · Rhythmus · Abend"
@@ -9,7 +10,7 @@ kb_version: "v57o"
 datei: "sk_schlaf_protokoll.pdf"
 ---
 
-**Für wen ist dieses Protokoll?** Für alle, die abends lange wach liegen oder nachts oft wach werden und ohne Mittel anfangen wollen. Wer die Prinzipien dahinter vertiefen will, findet die geistig-emotionale Seite in Protokoll P2, dem „Geistig-Emotionalen Regenerationsprotokoll".
+**Für wen ist dieses Protokoll?** Für alle, die abends lange wach liegen oder nachts oft wach werden und ohne Mittel anfangen wollen. Wer die Prinzipien dahinter vertiefen will, findet die geistig-emotionale Seite im Protokoll „Neuro-emotionale Balance", dem „Geistig-Emotionalen Regenerationsprotokoll".
 
 ::: hinweis
 **Wichtiger Hinweis:** Dieses Dokument ist eine Informationsgrundlage für das Gespräch mit deiner Praxis. Es ersetzt keinen ärztlichen Rat. Lies zuerst den Abschnitt „Erst klären". Ein verordnetes Mittel wird nie auf eigene Faust abgesetzt oder umgestellt.
@@ -97,7 +98,7 @@ Damit siehst du, ob dein Thema das Einschlafen oder das Durchschlafen ist. Die b
 
 **Geh in der ersten Stunde nach dem Aufstehen 15 Minuten nach draußen,** ohne Sonnenbrille und ohne in die Sonne zu schauen. Der Balkon oder der Weg zum Bäcker genügen, durch die Fensterscheibe reicht es nicht. Draußen ist es selbst bei bedecktem Himmel vielfach heller als in jedem Zimmer. Mach das jeden Tag etwa zur selben Zeit. <!-- kb: I016 -->
 
-**Trink Kaffee nur bis zum frühen Nachmittag.** Als Richtwert aus den Versuchen: eine Tasse Kaffee mindestens knapp neun Stunden vor dem Schlafen, ein stark koffeinhaltiges Getränk noch früher (PMID 36870101). Wer Koffein auf einmal weglässt, bekommt oft für einige Tage Kopfschmerz und Müdigkeit. Wie du es stufenweise senkst, steht in Protokoll P4. <!-- kb: Z401, Z855, Z853 -->
+**Trink Kaffee nur bis zum frühen Nachmittag.** Als Richtwert aus den Versuchen: eine Tasse Kaffee mindestens knapp neun Stunden vor dem Schlafen, ein stark koffeinhaltiges Getränk noch früher (PMID 36870101). Wer Koffein auf einmal weglässt, bekommt oft für einige Tage Kopfschmerz und Müdigkeit. Wie du es stufenweise senkst, steht im Protokoll „Junk überwinden". <!-- kb: Z401, Z855, Z853 -->
 
 *Woran du es merkst:* Nach einigen Tagen bis zwei Wochen wirst du abends früher müde und morgens leichter wach. Du schläfst schneller ein. <!-- kb: I016, Z402 -->
 
@@ -115,7 +116,7 @@ Damit siehst du, ob dein Thema das Einschlafen oder das Durchschlafen ist. Die b
 
 ## Stufe 4: Bewegung am Tag {#stufe-4}
 
-Regelmäßige Bewegung über mindestens zwei Monate bessert die Schlaf-Güte und die Schläfrigkeit am Tag. Die Einschlafzeit ändert sie nicht (22 Versuche, 1 806 Personen; PMID 34163383). Eine mittlere Menge reicht, etwa 230 Minuten zügiges Gehen pro Woche. Viel mehr bringt eher weniger (86 Versuche; PMID 40217183). Wie du anfängst, steht in Protokoll P5. <!-- kb: Z445, Z647 -->
+Regelmäßige Bewegung über mindestens zwei Monate bessert die Schlaf-Güte und die Schläfrigkeit am Tag. Die Einschlafzeit ändert sie nicht (22 Versuche, 1 806 Personen; PMID 34163383). Eine mittlere Menge reicht, etwa 230 Minuten zügiges Gehen pro Woche. Viel mehr bringt eher weniger (86 Versuche; PMID 40217183). Wie du anfängst, steht im Protokoll „Bewegung im Alltag". <!-- kb: Z445, Z647 -->
 
 ## Stufe 5: Das Schlaf-Programm (KVT-I) {#stufe-5}
 
@@ -202,7 +203,7 @@ Einschlafen heißt auch, das loszulassen, was tagsüber festgehalten wurde. Inne
 
 Schlaf lässt sich nicht erzwingen, aber vorbereiten. Vierzehn Nächte Tagebuch zeigen, ob es ums Einschlafen oder ums Durchschlafen geht. Dann kommen die feste Aufstehzeit mit Morgenlicht, der letzte Kaffee am frühen Nachmittag und ein Abend, der den Tag abschließt. Reicht das nicht, ist das Schlaf-Programm das Verfahren mit den besten Belegen.
 
-Bewegung am Tag steht in Protokoll P5. Wer abends etwas zum Abschalten braucht, findet den Weg dazu in Protokoll P4.
+Bewegung am Tag steht im Protokoll „Bewegung im Alltag". Wer abends etwas zum Abschalten braucht, findet den Weg dazu im Protokoll „Junk überwinden".
 
 ```{=opendocument}
 <text:p text:style-name="Seitenumbruch"/>
@@ -283,7 +284,7 @@ Stand: Dezember 2026, Fassung 0.95. Die Aussagen stammen aus der geprüften Wiss
 **Werkzeuge**
 
 - Selbsttest dieses Projekts: <https://stefankutter.github.io/docs/stoffwechsel-test.html>
-- Protokoll P4 „Junk überwinden" und Protokoll P5 „Bewegung im Alltag"
+- Protokolle „Junk überwinden" und „Bewegung im Alltag"
 
 **Studien**
 

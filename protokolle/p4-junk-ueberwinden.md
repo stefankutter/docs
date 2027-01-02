@@ -1,9 +1,10 @@
 ---
 kennung: P4
+nummer: 2
 nutzen: "Raus aus der Schleife"
 titel: "Junk überwinden"
 untertitel: "Belohnungs-System · Ausschleichen · Dabeibleiben"
-version: "1.0 (zur Freigabe)"
+version: "1.0"
 datum: "Dezember 2026"
 kb_version: "v57o"
 datei: "sk_junk_ueberwinden_protokoll.pdf"
@@ -22,7 +23,7 @@ Dieses Protokoll soll keine Moralpredigt sein. Dazu wäre ich auch nicht in der 
 
 In der Traumatherapie gilt als klar, was der Volksmund schon lange kennt: Die Substanz ist Sanitäter in der Not, aber auf Dauer eben doch der Untergang.
 
-Wonach wir im Grunde suchen, ist in P2 zur geistig-emotionalen Balance zusammengetragen: Erfüllung und Bindung, Stimulation und Bestätigung. Der Spruch „Sucht sucht" trägt für mich nach wie vor. Im Spirituellen ist es die Rückverbindung mit dem Schöpfer.
+Wonach wir im Grunde suchen, ist im Protokoll zur geistig-emotionalen Balance zusammengetragen: Erfüllung und Bindung, Stimulation und Bestätigung. Der Spruch „Sucht sucht" trägt für mich nach wie vor. Im Spirituellen ist es die Rückverbindung mit dem Schöpfer.
 
 Wie in diesem Protokoll mehrfach gewarnt: Nach jahrelanger Gewöhnung würde ich mich nicht auf Spontanheilung verlassen. Ein harter Entzug belastet das Gehirn über Wochen. Das lässt sich medizinisch abfedern, und auch das Ausschleichen der häufigsten Alltags-Substanzen lässt sich angenehmer gestalten.
 
@@ -31,7 +32,7 @@ Wie in diesem Protokoll mehrfach gewarnt: Nach jahrelanger Gewöhnung würde ich
 
 <!-- kb: autor -->
 
-**Für wen ist dieses Protokoll?** Für alle, denen etwas schwer zu lassen fällt, obwohl es ihnen nicht guttut: Kaffee, Essen, Alkohol, Cannabis, Zigaretten, Bildschirm oder Glücksspiel. Es zeigt zuerst den gemeinsamen Weg und dann je ein kurzes Kapitel. Wer die Prinzipien dahinter vertiefen will, findet die geistig-emotionale Seite in Protokoll P2, dem „Geistig-Emotionalen Regenerationsprotokoll".
+**Für wen ist dieses Protokoll?** Für alle, denen etwas schwer zu lassen fällt, obwohl es ihnen nicht guttut: Kaffee, Essen, Alkohol, Cannabis, Zigaretten, Bildschirm oder Glücksspiel. Es zeigt zuerst den gemeinsamen Weg und dann je ein kurzes Kapitel. Wer die Prinzipien dahinter vertiefen will, findet die geistig-emotionale Seite im Protokoll „Neuro-emotionale Balance", dem „Geistig-Emotionalen Regenerationsprotokoll".
 
 ::: hinweis
 **Wichtiger Hinweis:** Dieses Dokument ist eine Informationsgrundlage für das Gespräch mit deiner Praxis. Es ersetzt keinen ärztlichen Rat. Lies zuerst den Abschnitt „Erst klären". Ein verordnetes Mittel wird nie auf eigene Faust abgesetzt oder umgestellt.
@@ -255,7 +256,7 @@ Manche wechseln zwischen Cannabis und Alkohol hin und her. Ob Cannabis den Alkoh
 
 **Spielen:** Eine Spiel-Störung betrifft weltweit etwa 2 bis 3 von 100 Menschen, Männer etwa zweieinhalbmal so oft wie Frauen. Wie hoch die Zahl ausfällt, hängt stark vom Fragebogen ab (53 Studien; PMID 33028074). <!-- kb: Z1037 -->
 
-**Bildschirm am Abend und Schlaf:** siehe Protokoll P6 „Schlaf", Abend-Anker.
+**Bildschirm am Abend und Schlaf:** siehe Protokoll „Schlaf", Abend-Anker.
 
 ## 3.7 Glücksspiel: ein Ausblick {#gluecksspiel}
 
@@ -285,7 +286,7 @@ Ich habe selbst wenig Erfahrung mit Glücksspiel, erinnere mich aber gut an ein 
 
 **Nach dem Alkohol-Stopp: Rechne mit Monaten, nicht mit einer Woche.** Gedrückte Stimmung, Unruhe, schlechter Schlaf, zähes Denken und Verlangen können vier bis sechs Monate dauern. Das ist ein bekanntes Bild und kein Zeichen, dass etwas schiefläuft (27 Studien; PMID 35838422). Geh regelmäßig an die Luft und beweg dich so, dass du dabei noch reden kannst. In Studien sanken damit Angst, Niedergeschlagenheit und Stress deutlich. Die Trinkmenge sank dadurch nicht verlässlich (PMID 41067768). <!-- kb: Z163, Z164 -->
 
-Wie du mit Bewegung klein anfängst, steht in Protokoll P5 „Bewegung im Alltag". Dort findest du auch vier Mini-Proben für Gleichgewicht, Kraft und Tempo als Ausgangspunkt. <!-- kb: Z164 -->
+Wie du mit Bewegung klein anfängst, steht im Protokoll „Bewegung im Alltag". Dort findest du auch vier Mini-Proben für Gleichgewicht, Kraft und Tempo als Ausgangspunkt. <!-- kb: Z164 -->
 
 **Triff große Entscheidungen in den ersten Monaten nicht allein.** Leg vorher fest, wo deine Grenzen bei Tempo, Höhe und Geld liegen. Bei frisch Entgifteten ist das Urteil über Risiko messbar verschoben (114 Personen; PMID 28815629). Die Maßnahme selbst ist nicht getestet. <!-- kb: Z168 -->
 
@@ -342,7 +343,7 @@ Die Tür öffnet weniger der erste Schluck als der Gedanke danach: Jetzt ist es 
 
 Jedes Mittel hat eine Aufgabe übernommen. Darum trägt das Wegnehmen allein selten, und der Umbau der Auslöser mehr. Der Weg ist für alle Kapitel gleich: zuerst die Sicherheit klären, eine Woche hinschauen, einen großen Schritt zur Zeit gehen, den Abend vorher vergeben und für den Ausrutscher einen Plan für denselben Tag haben. Das meiste kehrt sich um, oft schon in Wochen.
 
-Für Kaffee, Alkohol und Rauchen folgt je ein eigenes Unter-Protokoll. Bewegung als Stütze steht in Protokoll P5, der Schlaf in den ersten Monaten in Protokoll P6.
+Für Kaffee, Alkohol und Rauchen folgt je ein eigenes Unter-Protokoll. Bewegung als Stütze steht im Protokoll „Bewegung im Alltag", der Schlaf in den ersten Monaten im Protokoll „Schlaf".
 
 ```{=opendocument}
 <text:p text:style-name="Seitenumbruch"/>

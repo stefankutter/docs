@@ -10,16 +10,18 @@ Neuigkeiten und Hintergrundartikel erscheinen laufend auf **[stefankutter.de](ht
 
 | Nr. | Titel | Direkt-Link |
 |---|---|---|
-| P1 | Mehr Energie im Alltag: Stoffwechsel-Regeneration | [PDF öffnen](https://raw.githubusercontent.com/stefankutter/docs/main/sk_metabolismus_protokoll.pdf) |
-| P2 | Geistig-emotionale Regeneration | [PDF öffnen](https://raw.githubusercontent.com/stefankutter/docs/main/sk_geistig_neuro_Regenerationsprotokoll.pdf) |
-| P3 | Schlüssel-Mineralien für die Regeneration | [PDF öffnen](https://raw.githubusercontent.com/stefankutter/docs/main/sk_mineralien_protokoll.pdf) |
-| P4 | Junk überwinden: Kaffee, Alkohol, Rauchen | [PDF öffnen](https://raw.githubusercontent.com/stefankutter/docs/main/sk_junk_ueberwinden_protokoll.pdf) |
-| P5 | Bewegung im Alltag | [PDF öffnen](https://raw.githubusercontent.com/stefankutter/docs/main/sk_bewegung_im_alltag_protokoll.pdf) |
-| P6 | Schlaf | [PDF öffnen](https://raw.githubusercontent.com/stefankutter/docs/main/sk_schlaf_protokoll.pdf) |
+| 1 | Neuro-emotionale Balance | [PDF öffnen](https://raw.githubusercontent.com/stefankutter/docs/main/sk_geistig_neuro_Regenerationsprotokoll.pdf) |
+| 2 | Junk überwinden: Kaffee, Alkohol, Rauchen | [PDF öffnen](https://raw.githubusercontent.com/stefankutter/docs/main/sk_junk_ueberwinden_protokoll.pdf) |
+| 3 | Schlaf | [PDF öffnen](https://raw.githubusercontent.com/stefankutter/docs/main/sk_schlaf_protokoll.pdf) |
+| 4 | Bewegung im Alltag | [PDF öffnen](https://raw.githubusercontent.com/stefankutter/docs/main/sk_bewegung_im_alltag_protokoll.pdf) |
+| 5 | Mehr Energie im Alltag: Stoffwechsel-Regeneration | [PDF öffnen](https://raw.githubusercontent.com/stefankutter/docs/main/sk_metabolismus_protokoll.pdf) |
+| 6 | Schlüssel-Mineralien für die Regeneration | [PDF öffnen](https://raw.githubusercontent.com/stefankutter/docs/main/sk_mineralien_protokoll.pdf) |
 
 In Vorbereitung, ohne feste Nummer: Darm-Reparatur · Leber, Galle und Detox-Wege · Parasiten und Überbesiedlungen.
 
-Die Protokolle P4 bis P6 liegen als Text mit Quell-Ankern im Ordner [protokolle](./protokolle); die PDFs werden daraus erzeugt.
+Die Reihe ist seit Januar 2027 neu nummeriert, mit der neuro-emotionalen Balance als Kern. Ältere PDFs tragen innen teils noch ihre frühere Nummer.
+
+Die Protokolle 2 bis 4 liegen als Text mit Quell-Ankern im Ordner [protokolle](./protokolle); die PDFs werden daraus erzeugt.
 
 ---
 

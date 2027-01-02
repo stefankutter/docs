@@ -93,10 +93,10 @@ def main():
     e = html.escape
     seite = f"""<!DOCTYPE html>
 <html lang="de"><head><meta charset="utf-8">
-<title>{e(kopf['titel'])} · Praxisprotokoll {e(kopf['kennung'])}</title>
+<title>{e(kopf['titel'])} · Praxisprotokoll Nr. {e(kopf['nummer'])}</title>
 <style>{css}</style></head><body>
 <header class="titel">
-<div class="reihe">Praxisprotokoll Nr. {e(kopf['kennung'][1:])} ({e(kopf['kennung'])})</div>
+<div class="reihe">Praxisprotokoll Nr. {e(kopf['nummer'])}</div>
 <h1 class="haupt">{e(kopf['titel'])}</h1>
 <div class="unter">{e(kopf['untertitel'])}</div>
 <div class="stand">Version {e(kopf['version'])} · {e(kopf['datum'])} · Stefan Kutter</div>
@@ -117,7 +117,7 @@ def main():
                     "--reference-doc", os.path.join(HIER, "vorlage.odt"),
                     "--lua-filter", os.path.join(HIER, "kasten.lua"), "--toc", "--toc-depth=2",
                     "-M", "title=" + titel,
-                    "-M", f"subtitle=Praxisprotokoll Nr. {kopf['kennung'][1:]} ({kopf['kennung']}) · {kopf['untertitel']}",
+                    "-M", f"subtitle=Praxisprotokoll Nr. {kopf['nummer']} · {kopf['untertitel']}",
                     "-M", "author=Stefan Kutter",
                     "-M", f"date=Version {kopf['version']} · {kopf['datum']}",
                     "-M", "toc-title=Inhalt", "-M", "lang=de-DE"],
