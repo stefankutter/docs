@@ -10,7 +10,7 @@ kb_version: "v57o"
 datei: "sk_schlaf_protokoll.pdf"
 ---
 
-**Für wen ist dieses Protokoll?** Für alle, die abends lange wach liegen oder nachts oft wach werden und ohne Mittel anfangen wollen. Wer die Prinzipien dahinter vertiefen will, findet die geistig-emotionale Seite im Protokoll „Neuro-Balance", dem „Geistig-Emotionalen Regenerationsprotokoll".
+**Für wen ist dieses Protokoll?** Für alle, die abends lange wach liegen oder nachts oft wach werden und ohne Mittel anfangen wollen. Wer die Prinzipien dahinter vertiefen will, findet die geistig-emotionale Seite im Protokoll „Neuro-emotionale Balance", dem „Geistig-Emotionalen Regenerationsprotokoll".
 
 ::: hinweis
 **Wichtiger Hinweis:** Dieses Dokument ist eine Informationsgrundlage für das Gespräch mit deiner Praxis. Es ersetzt keinen ärztlichen Rat. Lies zuerst den Abschnitt „Erst klären". Ein verordnetes Mittel wird nie auf eigene Faust abgesetzt oder umgestellt.

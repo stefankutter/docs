@@ -10,7 +10,7 @@ Neuigkeiten und Hintergrundartikel erscheinen laufend auf **[stefankutter.de](ht
 
 | Nr. | Titel | Direkt-Link |
 |---|---|---|
-| 1 | Neuro-Balance: geistig-emotionale Regeneration | [PDF öffnen](https://raw.githubusercontent.com/stefankutter/docs/main/sk_geistig_neuro_Regenerationsprotokoll.pdf) |
+| 1 | Neuro-emotionale Balance | [PDF öffnen](https://raw.githubusercontent.com/stefankutter/docs/main/sk_geistig_neuro_Regenerationsprotokoll.pdf) |
 | 2 | Junk überwinden: Kaffee, Alkohol, Rauchen | [PDF öffnen](https://raw.githubusercontent.com/stefankutter/docs/main/sk_junk_ueberwinden_protokoll.pdf) |
 | 3 | Schlaf | [PDF öffnen](https://raw.githubusercontent.com/stefankutter/docs/main/sk_schlaf_protokoll.pdf) |
 | 4 | Bewegung im Alltag | [PDF öffnen](https://raw.githubusercontent.com/stefankutter/docs/main/sk_bewegung_im_alltag_protokoll.pdf) |
@@ -19,7 +19,7 @@ Neuigkeiten und Hintergrundartikel erscheinen laufend auf **[stefankutter.de](ht
 
 In Vorbereitung, ohne feste Nummer: Darm-Reparatur · Leber, Galle und Detox-Wege · Parasiten und Überbesiedlungen.
 
-Die Reihe ist seit Januar 2027 neu nummeriert, mit der Neuro-Balance als Kern. Ältere PDFs tragen innen teils noch ihre frühere Nummer.
+Die Reihe ist seit Januar 2027 neu nummeriert, mit der neuro-emotionalen Balance als Kern. Ältere PDFs tragen innen teils noch ihre frühere Nummer.
 
 Die Protokolle 2 bis 4 liegen als Text mit Quell-Ankern im Ordner [protokolle](./protokolle); die PDFs werden daraus erzeugt.
 

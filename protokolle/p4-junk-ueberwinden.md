@@ -32,7 +32,7 @@ Wie in diesem Protokoll mehrfach gewarnt: Nach jahrelanger Gewöhnung würde ich
 
 <!-- kb: autor -->
 
-**Für wen ist dieses Protokoll?** Für alle, denen etwas schwer zu lassen fällt, obwohl es ihnen nicht guttut: Kaffee, Essen, Alkohol, Cannabis, Zigaretten, Bildschirm oder Glücksspiel. Es zeigt zuerst den gemeinsamen Weg und dann je ein kurzes Kapitel. Wer die Prinzipien dahinter vertiefen will, findet die geistig-emotionale Seite im Protokoll „Neuro-Balance", dem „Geistig-Emotionalen Regenerationsprotokoll".
+**Für wen ist dieses Protokoll?** Für alle, denen etwas schwer zu lassen fällt, obwohl es ihnen nicht guttut: Kaffee, Essen, Alkohol, Cannabis, Zigaretten, Bildschirm oder Glücksspiel. Es zeigt zuerst den gemeinsamen Weg und dann je ein kurzes Kapitel. Wer die Prinzipien dahinter vertiefen will, findet die geistig-emotionale Seite im Protokoll „Neuro-emotionale Balance", dem „Geistig-Emotionalen Regenerationsprotokoll".
 
 ::: hinweis
 **Wichtiger Hinweis:** Dieses Dokument ist eine Informationsgrundlage für das Gespräch mit deiner Praxis. Es ersetzt keinen ärztlichen Rat. Lies zuerst den Abschnitt „Erst klären". Ein verordnetes Mittel wird nie auf eigene Faust abgesetzt oder umgestellt.
